@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-30T05:40:15Z",
+  "generated_at": "2026-11-30T05:55:00Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
@@ -13,11 +13,11 @@
     "open_vetted_draft_prs": 23,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 84.35,
-    "total_gate_cpu_hours": 8.09
+    "total_agent_wall_hours": 85.62,
+    "total_gate_cpu_hours": 7.99
   },
   "pr_outcomes": {
-    "updated_at": "2026-11-30T05:40:15Z",
+    "updated_at": "2026-11-30T05:55:00Z",
     "total_prs_raised": 71,
     "merged_count": 40,
     "open_ready_count": 23,
@@ -1475,9 +1475,9 @@
         "review_decision": "PENDING",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 2,
+        "review_count": 4,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
-        "coverage_summary": "2450 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.59% (+0.08); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+        "coverage_summary": "2811 tests, 0 skipped"
       },
       {
         "pr_number": 518,
@@ -3040,9 +3040,9 @@
       "review_decision": "PENDING",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 2,
+      "review_count": 4,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
-      "coverage_summary": "2450 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.59% (+0.08); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+      "coverage_summary": "2811 tests, 0 skipped"
     },
     {
       "pr_number": 518,
@@ -3365,6 +3365,14 @@
         "source": "pilot_backfill"
       },
       {
+        "iter": "20261126-040311-prefetch-buffer-cache-bounds-and-buffer-safety",
+        "pr": "#517",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/PrefetchBufferCacheTest.java:1623",
+        "finding": "The two serveVectoredFromCache_rangeCancelledDuringAllocation_* tests exercise the pre-existing range.getByteBufferFuture().complete(buffer) false branch in completeFromSlices (immediately wrapping copyToAllocated) rather than one of the four modified bounds/overflow guards, and are not noted in the commit body.",
+        "source": "critic_history"
+      },
+      {
         "iter": "20261126-055809-metadata-extractor-method-handles",
         "pr": "#518",
         "severity": "nit",
@@ -3410,14 +3418,6 @@
         "severity": "nit",
         "category": "common/src/test/java/com/google/cloud/gcs/analyticscore/common/telemetry/TelemetryTest.java:279",
         "finding": "Several new test methods bundle lookup, iterator exhaustion, and mutator UnsupportedOperationException assertions into a single @Test method rather than strict single-assertion tests, though this matches existing tests in TelemetryTest and keeps the diff at 394/400 lines.",
-        "source": "critic_json"
-      },
-      {
-        "iter": "20261126-040311-prefetch-buffer-cache-bounds-and-buffer-safety",
-        "pr": "#517",
-        "severity": "nit",
-        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/PrefetchBufferCacheTest.java:1623",
-        "finding": "The two serveVectoredFromCache_rangeCancelledDuringAllocation_* tests exercise the pre-existing range.getByteBufferFuture().complete(buffer) false branch in completeFromSlices (immediately wrapping copyToAllocated) rather than one of the four modified bounds/overflow guards, and are not noted in the commit body.",
         "source": "critic_json"
       },
       {
