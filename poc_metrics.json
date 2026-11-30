@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-30T06:09:56Z",
+  "generated_at": "2026-11-30T06:20:48Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
@@ -9,22 +9,22 @@
     "error_or_quota_halted_iterations": 1,
     "substantive_iterations": 86,
     "unique_upstream_prs": 71,
-    "merged_upstream_prs": 40,
-    "open_vetted_draft_prs": 23,
+    "merged_upstream_prs": 41,
+    "open_vetted_draft_prs": 22,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 88.84,
-    "total_gate_cpu_hours": 8.01
+    "total_agent_wall_hours": 90.38,
+    "total_gate_cpu_hours": 7.93
   },
   "pr_outcomes": {
-    "updated_at": "2026-11-30T06:09:56Z",
+    "updated_at": "2026-11-30T06:20:48Z",
     "total_prs_raised": 71,
-    "merged_count": 40,
-    "open_ready_count": 23,
+    "merged_count": 41,
+    "open_ready_count": 22,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
-    "acceptance_rate_closed_prs": 0.833,
-    "overall_merge_rate_to_date": 0.563,
+    "acceptance_rate_closed_prs": 0.837,
+    "overall_merge_rate_to_date": 0.577,
     "median_hours_to_merge": 23.24,
     "prs": [
       {
@@ -1461,7 +1461,7 @@
         "pr_number": 517,
         "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/517",
         "title": "fix(client): harden buffer and offset bounds in PrefetchBufferCache",
-        "state": "OPEN_READY",
+        "state": "MERGED",
         "change_type": "fix",
         "task_class": "correctness_fix",
         "loc": 158,
@@ -1469,13 +1469,13 @@
         "deletions": 4,
         "iter": "20261126-040311-prefetch-buffer-cache-bounds-and-buffer-safety",
         "created_at": "2026-11-26T04:46:38Z",
-        "merged_at": null,
-        "closed_at": null,
-        "hours_to_merge": null,
+        "merged_at": "2026-11-30T06:19:40Z",
+        "closed_at": "2026-11-30T06:19:41Z",
+        "hours_to_merge": 97.55,
         "review_decision": "APPROVED",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 5,
+        "review_count": 6,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
         "coverage_summary": "2811 tests, 0 skipped"
       },
@@ -1540,10 +1540,10 @@
         "hours_to_merge": null,
         "review_decision": "PENDING",
         "commit_count": 1,
-        "comment_count": 3,
-        "review_count": 2,
+        "comment_count": 4,
+        "review_count": 3,
         "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -14.3% lat, +3.7% alloc)",
-        "coverage_summary": "2590 tests, 0 skipped; cov line 89.48% -> 89.49% (+0.00), branch 79.82% -> 79.85% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+        "coverage_summary": "2800 tests, 0 skipped; cov line 89.69% / branch 80.37% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
       {
         "pr_number": 523,
@@ -3026,7 +3026,7 @@
       "pr_number": 517,
       "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/517",
       "title": "fix(client): harden buffer and offset bounds in PrefetchBufferCache",
-      "state": "OPEN_READY",
+      "state": "MERGED",
       "change_type": "fix",
       "task_class": "correctness_fix",
       "loc": 158,
@@ -3034,13 +3034,13 @@
       "deletions": 4,
       "iter": "20261126-040311-prefetch-buffer-cache-bounds-and-buffer-safety",
       "created_at": "2026-11-26T04:46:38Z",
-      "merged_at": null,
-      "closed_at": null,
-      "hours_to_merge": null,
+      "merged_at": "2026-11-30T06:19:40Z",
+      "closed_at": "2026-11-30T06:19:41Z",
+      "hours_to_merge": 97.55,
       "review_decision": "APPROVED",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 5,
+      "review_count": 6,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
       "coverage_summary": "2811 tests, 0 skipped"
     },
@@ -3105,10 +3105,10 @@
       "hours_to_merge": null,
       "review_decision": "PENDING",
       "commit_count": 1,
-      "comment_count": 3,
-      "review_count": 2,
+      "comment_count": 4,
+      "review_count": 3,
       "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -14.3% lat, +3.7% alloc)",
-      "coverage_summary": "2590 tests, 0 skipped; cov line 89.48% -> 89.49% (+0.00), branch 79.82% -> 79.85% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+      "coverage_summary": "2800 tests, 0 skipped; cov line 89.69% / branch 80.37% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
     {
       "pr_number": 523,
@@ -4075,33 +4075,33 @@
     "human_touch_hours_all_iters": 3.8,
     "human_touch_source": "pilot_reconstructed_all_iters (3.8h)",
     "headline_realized_merged_only": {
-      "merged_pr_count": 40,
+      "merged_pr_count": 41,
       "weights": {
         "w_merged": 1.0,
         "w_draft": 0.0,
         "w_rejected_or_smoke": 0.0
       },
-      "gross_counterfactual_hours_p25": 191.98,
-      "gross_counterfactual_hours_p50": 280.41,
-      "net_saved_hours_p25": 188.18,
-      "net_saved_hours_p50": 276.61,
-      "net_saved_swe_days_p25": 23.52,
-      "net_saved_swe_days_p50": 34.58
+      "gross_counterfactual_hours_p25": 195.98,
+      "gross_counterfactual_hours_p50": 286.41,
+      "net_saved_hours_p25": 192.18,
+      "net_saved_hours_p50": 282.61,
+      "net_saved_swe_days_p25": 24.02,
+      "net_saved_swe_days_p50": 35.33
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 23,
-      "raw_counterfactual_hours_p25": 101.34,
-      "raw_counterfactual_hours_p50": 150.02,
+      "open_draft_pr_count": 22,
+      "raw_counterfactual_hours_p25": 97.34,
+      "raw_counterfactual_hours_p50": 144.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.563,
-      "risk_adjusted_hours_p25": 80.18,
-      "risk_adjusted_hours_p50": 119.01
+      "empirical_promoted_merge_rate": 0.577,
+      "risk_adjusted_hours_p25": 77.38,
+      "risk_adjusted_hours_p50": 114.81
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 268.36,
-      "net_saved_hours_p50": 395.62,
-      "net_saved_swe_days_p25": 33.55,
-      "net_saved_swe_days_p50": 49.45
+      "net_saved_hours_p25": 269.56,
+      "net_saved_hours_p50": 397.42,
+      "net_saved_swe_days_p25": 33.7,
+      "net_saved_swe_days_p50": 49.68
     }
   }
 }
