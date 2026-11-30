@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-28T13:00:31Z",
+  "generated_at": "2026-11-30T05:40:15Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
@@ -9,23 +9,23 @@
     "error_or_quota_halted_iterations": 1,
     "substantive_iterations": 86,
     "unique_upstream_prs": 71,
-    "merged_upstream_prs": 39,
-    "open_vetted_draft_prs": 25,
-    "closed_unmerged_prs": 7,
+    "merged_upstream_prs": 40,
+    "open_vetted_draft_prs": 23,
+    "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 83.07,
+    "total_agent_wall_hours": 84.35,
     "total_gate_cpu_hours": 8.09
   },
   "pr_outcomes": {
-    "updated_at": "2026-11-28T13:00:31Z",
+    "updated_at": "2026-11-30T05:40:15Z",
     "total_prs_raised": 71,
-    "merged_count": 39,
-    "open_ready_count": 25,
+    "merged_count": 40,
+    "open_ready_count": 23,
     "open_draft_count": 0,
-    "closed_unmerged_count": 7,
-    "acceptance_rate_closed_prs": 0.848,
-    "overall_merge_rate_to_date": 0.549,
-    "median_hours_to_merge": 21.67,
+    "closed_unmerged_count": 8,
+    "acceptance_rate_closed_prs": 0.833,
+    "overall_merge_rate_to_date": 0.563,
+    "median_hours_to_merge": 23.24,
     "prs": [
       {
         "pr_number": 407,
@@ -1453,7 +1453,7 @@
         "review_decision": "PENDING",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 1,
+        "review_count": 2,
         "perf_summary": "10/45 IMPROVED (top: `TelemetryOverheadBenchmark.recordMetric{listenerCount=0}` -22.3% lat, -22.3% alloc)",
         "coverage_summary": "2411 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.00), branch 79.28% -> 79.35% (+0.07); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
@@ -1475,7 +1475,7 @@
         "review_decision": "PENDING",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 1,
+        "review_count": 2,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
         "coverage_summary": "2450 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.59% (+0.08); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
@@ -1483,7 +1483,7 @@
         "pr_number": 518,
         "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/518",
         "title": "perf(client): use MethodHandle in GcsReadChannelMetadataExtractor",
-        "state": "OPEN_READY",
+        "state": "CLOSED_UNMERGED",
         "change_type": "perf",
         "task_class": "perf_or_feature_change",
         "loc": 205,
@@ -1492,11 +1492,11 @@
         "iter": "20261126-055809-metadata-extractor-method-handles",
         "created_at": "2026-11-26T06:19:52Z",
         "merged_at": null,
-        "closed_at": null,
+        "closed_at": "2026-11-30T04:14:00Z",
         "hours_to_merge": null,
         "review_decision": "PENDING",
         "commit_count": 1,
-        "comment_count": 3,
+        "comment_count": 4,
         "review_count": 3,
         "perf_summary": "9/45 IMPROVED (top: `TelemetryOverheadBenchmark.recordMetric{listenerCount=0}` -9.7% lat, -9.9% alloc)",
         "coverage_summary": "2441 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.53% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
@@ -1519,7 +1519,7 @@
         "review_decision": "PENDING",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 1,
+        "review_count": 2,
         "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.8% lat, -2.2% alloc)",
         "coverage_summary": "2799 tests, 0 skipped; cov line 89.68% / branch 80.32% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
@@ -1541,7 +1541,7 @@
         "review_decision": "PENDING",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 1,
+        "review_count": 2,
         "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -14.3% lat, +3.7% alloc)",
         "coverage_summary": "2590 tests, 0 skipped; cov line 89.48% -> 89.49% (+0.00), branch 79.82% -> 79.85% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
@@ -1549,7 +1549,7 @@
         "pr_number": 523,
         "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/523",
         "title": "fix(client): reject non-object itemIds in create and createWriteChannel",
-        "state": "OPEN_READY",
+        "state": "MERGED",
         "change_type": "fix",
         "task_class": "correctness_fix",
         "loc": 78,
@@ -1557,13 +1557,13 @@
         "deletions": 4,
         "iter": "20261127-101051-reject-non-object-item-ids-in-create-write-channel",
         "created_at": "2026-11-27T10:28:23Z",
-        "merged_at": null,
-        "closed_at": null,
-        "hours_to_merge": null,
-        "review_decision": "PENDING",
+        "merged_at": "2026-11-30T05:39:29Z",
+        "closed_at": "2026-11-30T05:39:29Z",
+        "hours_to_merge": 67.19,
+        "review_decision": "APPROVED",
         "commit_count": 1,
         "comment_count": 3,
-        "review_count": 1,
+        "review_count": 2,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -8.4% lat, -0.2% alloc)",
         "coverage_summary": "2797 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.38% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       },
@@ -3018,7 +3018,7 @@
       "review_decision": "PENDING",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 1,
+      "review_count": 2,
       "perf_summary": "10/45 IMPROVED (top: `TelemetryOverheadBenchmark.recordMetric{listenerCount=0}` -22.3% lat, -22.3% alloc)",
       "coverage_summary": "2411 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.00), branch 79.28% -> 79.35% (+0.07); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
@@ -3040,7 +3040,7 @@
       "review_decision": "PENDING",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 1,
+      "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
       "coverage_summary": "2450 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.59% (+0.08); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
@@ -3048,7 +3048,7 @@
       "pr_number": 518,
       "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/518",
       "title": "perf(client): use MethodHandle in GcsReadChannelMetadataExtractor",
-      "state": "OPEN_READY",
+      "state": "CLOSED_UNMERGED",
       "change_type": "perf",
       "task_class": "perf_or_feature_change",
       "loc": 205,
@@ -3057,11 +3057,11 @@
       "iter": "20261126-055809-metadata-extractor-method-handles",
       "created_at": "2026-11-26T06:19:52Z",
       "merged_at": null,
-      "closed_at": null,
+      "closed_at": "2026-11-30T04:14:00Z",
       "hours_to_merge": null,
       "review_decision": "PENDING",
       "commit_count": 1,
-      "comment_count": 3,
+      "comment_count": 4,
       "review_count": 3,
       "perf_summary": "9/45 IMPROVED (top: `TelemetryOverheadBenchmark.recordMetric{listenerCount=0}` -9.7% lat, -9.9% alloc)",
       "coverage_summary": "2441 tests, 0 skipped; cov line 89.25% -> 89.26% (+0.01), branch 79.51% -> 79.53% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
@@ -3084,7 +3084,7 @@
       "review_decision": "PENDING",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 1,
+      "review_count": 2,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.8% lat, -2.2% alloc)",
       "coverage_summary": "2799 tests, 0 skipped; cov line 89.68% / branch 80.32% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
@@ -3106,7 +3106,7 @@
       "review_decision": "PENDING",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 1,
+      "review_count": 2,
       "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -14.3% lat, +3.7% alloc)",
       "coverage_summary": "2590 tests, 0 skipped; cov line 89.48% -> 89.49% (+0.00), branch 79.82% -> 79.85% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
@@ -3114,7 +3114,7 @@
       "pr_number": 523,
       "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/523",
       "title": "fix(client): reject non-object itemIds in create and createWriteChannel",
-      "state": "OPEN_READY",
+      "state": "MERGED",
       "change_type": "fix",
       "task_class": "correctness_fix",
       "loc": 78,
@@ -3122,13 +3122,13 @@
       "deletions": 4,
       "iter": "20261127-101051-reject-non-object-item-ids-in-create-write-channel",
       "created_at": "2026-11-27T10:28:23Z",
-      "merged_at": null,
-      "closed_at": null,
-      "hours_to_merge": null,
-      "review_decision": "PENDING",
+      "merged_at": "2026-11-30T05:39:29Z",
+      "closed_at": "2026-11-30T05:39:29Z",
+      "hours_to_merge": 67.19,
+      "review_decision": "APPROVED",
       "commit_count": 1,
       "comment_count": 3,
-      "review_count": 1,
+      "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -8.4% lat, -0.2% alloc)",
       "coverage_summary": "2797 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.38% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     },
@@ -3365,6 +3365,22 @@
         "source": "pilot_backfill"
       },
       {
+        "iter": "20261126-055809-metadata-extractor-method-handles",
+        "pr": "#518",
+        "severity": "nit",
+        "category": "client/src/main/java/com/google/cloud/gcs/analyticscore/client/GcsReadChannelMetadataExtractor.java:173",
+        "finding": "addMatchingZeroArgMethods (and ChannelAccessors.forClass) does not explicitly filter Modifier.isStatic before calling LOOKUP.unreflect / LOOKUP.unreflectGetter + asType(OBJECT_GETTER_TYPE / LONG_GETTER_TYPE). A static zero-arg candidate method or field produces an arity-0 MethodHandle and throws WrongMethodTypeException in asType, which is safely caught by catch (ReflectiveOperationException | RuntimeException) and logged/ignored, so behavior is safe on all real SDK classes.",
+        "source": "critic_json"
+      },
+      {
+        "iter": "20261126-055809-metadata-extractor-method-handles",
+        "pr": "#518",
+        "severity": "nit",
+        "category": "benchmarks/src/main/java/com/google/cloud/gcs/analyticscore/benchmarks/GcsReadChannelOpenBenchmark.java:55",
+        "finding": "In gates.json, GcsReadChannelOpenBenchmark.openAndReadOneByte_withItemId itself landed at NO_CHANGE (1452.01 -> 1428.01 B/op [-24 B/op, p_sig=false] due to between-fork C2 scalar-replacement variance: base forks 1480/1424 B vs cand forks 1464/1392 B; latency +4.39%), while the predicted -84 to -96 B/op (-5.57% to -6.52%) allocation and latency improvements materialized cleanly on the multi-callsite unknown-size GcsItemId benchmarks (ReadStrategyBenchmark.seekAndRead and FooterPrefetchBenchmark.readFooterUnknownSize), and 5 of the 9 IMPROVED rows (withFileInfo, TelemetryOverheadBenchmark, VectoredRangeCoalescingBenchmark) do not invoke GcsReadChannelMetadataExtractor.",
+        "source": "critic_json"
+      },
+      {
         "iter": "20261128-034941-adaptive-read-strategy-sequential-switch-seek",
         "pr": "#524",
         "severity": "nit",
@@ -3394,22 +3410,6 @@
         "severity": "nit",
         "category": "common/src/test/java/com/google/cloud/gcs/analyticscore/common/telemetry/TelemetryTest.java:279",
         "finding": "Several new test methods bundle lookup, iterator exhaustion, and mutator UnsupportedOperationException assertions into a single @Test method rather than strict single-assertion tests, though this matches existing tests in TelemetryTest and keeps the diff at 394/400 lines.",
-        "source": "critic_json"
-      },
-      {
-        "iter": "20261126-055809-metadata-extractor-method-handles",
-        "pr": "#518",
-        "severity": "nit",
-        "category": "client/src/main/java/com/google/cloud/gcs/analyticscore/client/GcsReadChannelMetadataExtractor.java:173",
-        "finding": "addMatchingZeroArgMethods (and ChannelAccessors.forClass) does not explicitly filter Modifier.isStatic before calling LOOKUP.unreflect / LOOKUP.unreflectGetter + asType(OBJECT_GETTER_TYPE / LONG_GETTER_TYPE). A static zero-arg candidate method or field produces an arity-0 MethodHandle and throws WrongMethodTypeException in asType, which is safely caught by catch (ReflectiveOperationException | RuntimeException) and logged/ignored, so behavior is safe on all real SDK classes.",
-        "source": "critic_json"
-      },
-      {
-        "iter": "20261126-055809-metadata-extractor-method-handles",
-        "pr": "#518",
-        "severity": "nit",
-        "category": "benchmarks/src/main/java/com/google/cloud/gcs/analyticscore/benchmarks/GcsReadChannelOpenBenchmark.java:55",
-        "finding": "In gates.json, GcsReadChannelOpenBenchmark.openAndReadOneByte_withItemId itself landed at NO_CHANGE (1452.01 -> 1428.01 B/op [-24 B/op, p_sig=false] due to between-fork C2 scalar-replacement variance: base forks 1480/1424 B vs cand forks 1464/1392 B; latency +4.39%), while the predicted -84 to -96 B/op (-5.57% to -6.52%) allocation and latency improvements materialized cleanly on the multi-callsite unknown-size GcsItemId benchmarks (ReadStrategyBenchmark.seekAndRead and FooterPrefetchBenchmark.readFooterUnknownSize), and 5 of the 9 IMPROVED rows (withFileInfo, TelemetryOverheadBenchmark, VectoredRangeCoalescingBenchmark) do not invoke GcsReadChannelMetadataExtractor.",
         "source": "critic_json"
       },
       {
@@ -4067,33 +4067,33 @@
     "human_touch_hours_all_iters": 3.8,
     "human_touch_source": "pilot_reconstructed_all_iters (3.8h)",
     "headline_realized_merged_only": {
-      "merged_pr_count": 39,
+      "merged_pr_count": 40,
       "weights": {
         "w_merged": 1.0,
         "w_draft": 0.0,
         "w_rejected_or_smoke": 0.0
       },
-      "gross_counterfactual_hours_p25": 187.98,
-      "gross_counterfactual_hours_p50": 274.41,
-      "net_saved_hours_p25": 184.18,
-      "net_saved_hours_p50": 270.61,
-      "net_saved_swe_days_p25": 23.02,
-      "net_saved_swe_days_p50": 33.83
+      "gross_counterfactual_hours_p25": 191.98,
+      "gross_counterfactual_hours_p50": 280.41,
+      "net_saved_hours_p25": 188.18,
+      "net_saved_hours_p50": 276.61,
+      "net_saved_swe_days_p25": 23.52,
+      "net_saved_swe_days_p50": 34.58
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 25,
-      "raw_counterfactual_hours_p25": 110.67,
-      "raw_counterfactual_hours_p50": 164.02,
+      "open_draft_pr_count": 23,
+      "raw_counterfactual_hours_p25": 101.34,
+      "raw_counterfactual_hours_p50": 150.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.549,
-      "risk_adjusted_hours_p25": 86.71,
-      "risk_adjusted_hours_p50": 128.81
+      "empirical_promoted_merge_rate": 0.563,
+      "risk_adjusted_hours_p25": 80.18,
+      "risk_adjusted_hours_p50": 119.01
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 270.89,
-      "net_saved_hours_p50": 399.42,
-      "net_saved_swe_days_p25": 33.86,
-      "net_saved_swe_days_p50": 49.93
+      "net_saved_hours_p25": 268.36,
+      "net_saved_hours_p50": 395.62,
+      "net_saved_swe_days_p25": 33.55,
+      "net_saved_swe_days_p50": 49.45
     }
   }
 }
