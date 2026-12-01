@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:54:47Z",
+  "updated_at": "2026-12-01T05:00:01Z",
   "total_prs_raised": 72,
   "merged_count": 42,
   "open_ready_count": 22,
@@ -1525,7 +1525,7 @@
       "comment_count": 4,
       "review_count": 4,
       "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -14.3% lat, +3.7% alloc)",
-      "coverage_summary": "2814 tests, 0 skipped"
+      "coverage_summary": "2826 tests, 0 skipped"
     },
     {
       "pr_number": 523,
