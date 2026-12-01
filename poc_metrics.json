@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-01T08:39:54Z",
+  "generated_at": "2026-12-01T08:41:05Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.21
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-01T08:39:54Z",
+    "updated_at": "2026-12-01T08:41:05Z",
     "total_prs_raised": 73,
     "merged_count": 44,
     "open_ready_count": 21,
