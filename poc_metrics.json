@@ -1,30 +1,30 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T06:29:55Z",
+  "generated_at": "2026-12-01T06:37:06Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 87,
+    "total_iterations_logged": 88,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 1,
-    "substantive_iterations": 85,
-    "unique_upstream_prs": 72,
+    "substantive_iterations": 86,
+    "unique_upstream_prs": 73,
     "merged_upstream_prs": 44,
-    "open_vetted_draft_prs": 20,
+    "open_vetted_draft_prs": 21,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 91.47,
-    "total_gate_cpu_hours": 7.98
+    "total_agent_wall_hours": 92.25,
+    "total_gate_cpu_hours": 8.21
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-01T06:29:55Z",
-    "total_prs_raised": 72,
+    "updated_at": "2026-12-01T06:37:06Z",
+    "total_prs_raised": 73,
     "merged_count": 44,
-    "open_ready_count": 20,
+    "open_ready_count": 21,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
     "acceptance_rate_closed_prs": 0.846,
-    "overall_merge_rate_to_date": 0.611,
+    "overall_merge_rate_to_date": 0.603,
     "median_hours_to_merge": 24.59,
     "prs": [
       {
@@ -1610,6 +1610,28 @@
         "review_count": 2,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=16777216}` -6.9% lat, +4.5% alloc)",
         "coverage_summary": "2816 tests, 0 skipped; cov line 89.69% -> 89.70% (+0.01), branch 80.46% -> 80.48% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+      },
+      {
+        "pr_number": 529,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/529",
+        "title": "fix(client): propagate Error causes in GcsBidiReadChannel",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 84,
+        "additions": 83,
+        "deletions": 1,
+        "iter": "20261201-055004-bidi-read-channel-propagate-error-causes",
+        "created_at": "2026-12-01T06:36:19Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
+        "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       }
     ]
   },
@@ -3197,6 +3219,28 @@
       "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=16777216}` -6.9% lat, +4.5% alloc)",
       "coverage_summary": "2816 tests, 0 skipped; cov line 89.69% -> 89.70% (+0.01), branch 80.46% -> 80.48% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+    },
+    {
+      "pr_number": 529,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/529",
+      "title": "fix(client): propagate Error causes in GcsBidiReadChannel",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 84,
+      "additions": 83,
+      "deletions": 1,
+      "iter": "20261201-055004-bidi-read-channel-propagate-error-causes",
+      "created_at": "2026-12-01T06:36:19Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
+      "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     }
   ],
   "perf_and_bug_ledger": {
@@ -3407,6 +3451,14 @@
         "category": "benchmark_validity",
         "finding": "Empty OperationListener callbacks allowed C2 JIT scalar replacement of MetricKey and singletonMap; consuming into a volatile sink corrected recordMetric from 3.0 ns/op to 11.7 ns/op.",
         "source": "pilot_backfill"
+      },
+      {
+        "iter": "20261201-055004-bidi-read-channel-propagate-error-causes",
+        "pr": "#529",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/GcsBidiReadChannelTest.java:1191",
+        "finding": "range.getByteBufferFuture().get() has no timeout; if the `| Error` catch in readVectored() were ever regressed, this assertion would block until the JUnit/Surefire timeout rather than failing fast. (Matches existing tests in GcsBidiReadChannelTest, so non-blocking.)",
+        "source": "critic_json"
       },
       {
         "iter": "20261127-040438-gcs-client-get-folder-info-resource-name",
@@ -4133,19 +4185,19 @@
       "net_saved_swe_days_p50": 37.58
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 20,
-      "raw_counterfactual_hours_p25": 89.34,
-      "raw_counterfactual_hours_p50": 132.02,
+      "open_draft_pr_count": 21,
+      "raw_counterfactual_hours_p25": 93.34,
+      "raw_counterfactual_hours_p50": 138.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.611,
-      "risk_adjusted_hours_p25": 71.78,
-      "risk_adjusted_hours_p50": 106.41
+      "empirical_promoted_merge_rate": 0.603,
+      "risk_adjusted_hours_p25": 74.58,
+      "risk_adjusted_hours_p50": 110.61
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 275.96,
-      "net_saved_hours_p50": 407.02,
-      "net_saved_swe_days_p25": 34.5,
-      "net_saved_swe_days_p50": 50.88
+      "net_saved_hours_p25": 278.76,
+      "net_saved_hours_p50": 411.22,
+      "net_saved_swe_days_p25": 34.84,
+      "net_saved_swe_days_p50": 51.4
     }
   }
 }

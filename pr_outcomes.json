@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T06:29:55Z",
-  "total_prs_raised": 72,
+  "updated_at": "2026-12-01T06:37:06Z",
+  "total_prs_raised": 73,
   "merged_count": 44,
-  "open_ready_count": 20,
+  "open_ready_count": 21,
   "open_draft_count": 0,
   "closed_unmerged_count": 8,
   "acceptance_rate_closed_prs": 0.846,
-  "overall_merge_rate_to_date": 0.611,
+  "overall_merge_rate_to_date": 0.603,
   "median_hours_to_merge": 24.59,
   "prs": [
     {
@@ -1592,6 +1592,28 @@
       "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=16777216}` -6.9% lat, +4.5% alloc)",
       "coverage_summary": "2816 tests, 0 skipped; cov line 89.69% -> 89.70% (+0.01), branch 80.46% -> 80.48% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+    },
+    {
+      "pr_number": 529,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/529",
+      "title": "fix(client): propagate Error causes in GcsBidiReadChannel",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 84,
+      "additions": 83,
+      "deletions": 1,
+      "iter": "20261201-055004-bidi-read-channel-propagate-error-causes",
+      "created_at": "2026-12-01T06:36:19Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
+      "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     }
   ]
 }
