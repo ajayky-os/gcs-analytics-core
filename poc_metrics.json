@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T05:14:42Z",
+  "generated_at": "2026-12-01T05:17:24Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
@@ -9,22 +9,22 @@
     "error_or_quota_halted_iterations": 1,
     "substantive_iterations": 85,
     "unique_upstream_prs": 72,
-    "merged_upstream_prs": 42,
-    "open_vetted_draft_prs": 22,
+    "merged_upstream_prs": 43,
+    "open_vetted_draft_prs": 21,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 91.47,
     "total_gate_cpu_hours": 7.98
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-01T05:14:42Z",
+    "updated_at": "2026-12-01T05:17:24Z",
     "total_prs_raised": 72,
-    "merged_count": 42,
-    "open_ready_count": 22,
+    "merged_count": 43,
+    "open_ready_count": 21,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
-    "acceptance_rate_closed_prs": 0.84,
-    "overall_merge_rate_to_date": 0.583,
+    "acceptance_rate_closed_prs": 0.843,
+    "overall_merge_rate_to_date": 0.597,
     "median_hours_to_merge": 24.05,
     "prs": [
       {
@@ -1505,7 +1505,7 @@
         "pr_number": 521,
         "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/521",
         "title": "test(client): verify verbatim getFolderInfo itemInfo and FakeGcsClientImpl",
-        "state": "OPEN_READY",
+        "state": "MERGED",
         "change_type": "fix",
         "task_class": "correctness_fix",
         "loc": 102,
@@ -1513,9 +1513,9 @@
         "deletions": 6,
         "iter": "20261127-040438-gcs-client-get-folder-info-resource-name",
         "created_at": "2026-11-27T04:36:25Z",
-        "merged_at": null,
-        "closed_at": null,
-        "hours_to_merge": null,
+        "merged_at": "2026-12-01T05:16:45Z",
+        "closed_at": "2026-12-01T05:16:45Z",
+        "hours_to_merge": 96.67,
         "review_decision": "APPROVED",
         "commit_count": 1,
         "comment_count": 3,
@@ -3092,7 +3092,7 @@
       "pr_number": 521,
       "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/521",
       "title": "test(client): verify verbatim getFolderInfo itemInfo and FakeGcsClientImpl",
-      "state": "OPEN_READY",
+      "state": "MERGED",
       "change_type": "fix",
       "task_class": "correctness_fix",
       "loc": 102,
@@ -3100,9 +3100,9 @@
       "deletions": 6,
       "iter": "20261127-040438-gcs-client-get-folder-info-resource-name",
       "created_at": "2026-11-27T04:36:25Z",
-      "merged_at": null,
-      "closed_at": null,
-      "hours_to_merge": null,
+      "merged_at": "2026-12-01T05:16:45Z",
+      "closed_at": "2026-12-01T05:16:45Z",
+      "hours_to_merge": 96.67,
       "review_decision": "APPROVED",
       "commit_count": 1,
       "comment_count": 3,
@@ -4119,33 +4119,33 @@
     "human_touch_hours_all_iters": 3.8,
     "human_touch_source": "pilot_reconstructed_all_iters (3.8h)",
     "headline_realized_merged_only": {
-      "merged_pr_count": 42,
+      "merged_pr_count": 43,
       "weights": {
         "w_merged": 1.0,
         "w_draft": 0.0,
         "w_rejected_or_smoke": 0.0
       },
-      "gross_counterfactual_hours_p25": 199.98,
-      "gross_counterfactual_hours_p50": 292.41,
-      "net_saved_hours_p25": 196.18,
-      "net_saved_hours_p50": 288.61,
-      "net_saved_swe_days_p25": 24.52,
-      "net_saved_swe_days_p50": 36.08
+      "gross_counterfactual_hours_p25": 203.98,
+      "gross_counterfactual_hours_p50": 298.41,
+      "net_saved_hours_p25": 200.18,
+      "net_saved_hours_p50": 294.61,
+      "net_saved_swe_days_p25": 25.02,
+      "net_saved_swe_days_p50": 36.83
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 22,
-      "raw_counterfactual_hours_p25": 97.34,
-      "raw_counterfactual_hours_p50": 144.02,
+      "open_draft_pr_count": 21,
+      "raw_counterfactual_hours_p25": 93.34,
+      "raw_counterfactual_hours_p50": 138.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.583,
-      "risk_adjusted_hours_p25": 77.38,
-      "risk_adjusted_hours_p50": 114.81
+      "empirical_promoted_merge_rate": 0.597,
+      "risk_adjusted_hours_p25": 74.58,
+      "risk_adjusted_hours_p50": 110.61
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 273.56,
-      "net_saved_hours_p50": 403.42,
-      "net_saved_swe_days_p25": 34.2,
-      "net_saved_swe_days_p50": 50.43
+      "net_saved_hours_p25": 274.76,
+      "net_saved_hours_p50": 405.22,
+      "net_saved_swe_days_p25": 34.34,
+      "net_saved_swe_days_p50": 50.65
     }
   }
 }
