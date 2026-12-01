@@ -1,30 +1,30 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T04:29:45Z",
+  "generated_at": "2026-12-01T04:31:09Z",
   "project": "gcs-analytics-core",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 86,
+    "total_iterations_logged": 87,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 1,
-    "substantive_iterations": 84,
-    "unique_upstream_prs": 71,
+    "substantive_iterations": 85,
+    "unique_upstream_prs": 72,
     "merged_upstream_prs": 41,
-    "open_vetted_draft_prs": 22,
+    "open_vetted_draft_prs": 23,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 90.38,
-    "total_gate_cpu_hours": 7.93
+    "total_agent_wall_hours": 91.09,
+    "total_gate_cpu_hours": 8.09
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-01T04:29:45Z",
-    "total_prs_raised": 71,
+    "updated_at": "2026-12-01T04:31:09Z",
+    "total_prs_raised": 72,
     "merged_count": 41,
-    "open_ready_count": 22,
+    "open_ready_count": 23,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
     "acceptance_rate_closed_prs": 0.837,
-    "overall_merge_rate_to_date": 0.577,
+    "overall_merge_rate_to_date": 0.569,
     "median_hours_to_merge": 23.24,
     "prs": [
       {
@@ -1588,6 +1588,28 @@
         "review_count": 1,
         "perf_summary": "10/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -6.0% lat, -0.0% alloc)",
         "coverage_summary": "2792 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.32% (-0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+      },
+      {
+        "pr_number": 527,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/527",
+        "title": "fix(client): propagate Errors from metadata extraction and vectored reads",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 155,
+        "additions": 154,
+        "deletions": 1,
+        "iter": "20261201-034754-metadata-extractor-and-vectored-error-propagation",
+        "created_at": "2026-12-01T04:30:15Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=16777216}` -6.9% lat, +4.5% alloc)",
+        "coverage_summary": "2816 tests, 0 skipped; cov line 89.69% -> 89.70% (+0.01), branch 80.46% -> 80.48% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
       }
     ]
   },
@@ -3153,6 +3175,28 @@
       "review_count": 1,
       "perf_summary": "10/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -6.0% lat, -0.0% alloc)",
       "coverage_summary": "2792 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.32% (-0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
+    },
+    {
+      "pr_number": 527,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/527",
+      "title": "fix(client): propagate Errors from metadata extraction and vectored reads",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 155,
+      "additions": 154,
+      "deletions": 1,
+      "iter": "20261201-034754-metadata-extractor-and-vectored-error-propagation",
+      "created_at": "2026-12-01T04:30:15Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=16777216}` -6.9% lat, +4.5% alloc)",
+      "coverage_summary": "2816 tests, 0 skipped; cov line 89.69% -> 89.70% (+0.01), branch 80.46% -> 80.48% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)"
     }
   ],
   "perf_and_bug_ledger": {
@@ -4089,19 +4133,19 @@
       "net_saved_swe_days_p50": 35.33
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 22,
-      "raw_counterfactual_hours_p25": 97.34,
-      "raw_counterfactual_hours_p50": 144.02,
+      "open_draft_pr_count": 23,
+      "raw_counterfactual_hours_p25": 101.34,
+      "raw_counterfactual_hours_p50": 150.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.577,
-      "risk_adjusted_hours_p25": 77.38,
-      "risk_adjusted_hours_p50": 114.81
+      "empirical_promoted_merge_rate": 0.569,
+      "risk_adjusted_hours_p25": 80.18,
+      "risk_adjusted_hours_p50": 119.01
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 269.56,
-      "net_saved_hours_p50": 397.42,
-      "net_saved_swe_days_p25": 33.7,
-      "net_saved_swe_days_p50": 49.68
+      "net_saved_hours_p25": 272.36,
+      "net_saved_hours_p50": 401.62,
+      "net_saved_swe_days_p25": 34.05,
+      "net_saved_swe_days_p50": 50.2
     }
   }
 }
