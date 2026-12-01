@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-01T12:10:20Z",
+  "generated_at": "2026-12-01T12:15:32Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.38
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-01T12:10:20Z",
+    "updated_at": "2026-12-01T12:15:32Z",
     "total_prs_raised": 74,
     "merged_count": 44,
     "open_ready_count": 22,
@@ -630,7 +630,7 @@
         "review_count": 5,
         "perf_summary": "29/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=0,strategy=SEQUENTIAL}` -11.7% lat, -19.3% alloc)",
         "coverage_summary": "\u2014",
-        "age_days": 31.2,
+        "age_days": 31.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -717,7 +717,7 @@
         "review_count": 4,
         "perf_summary": "16/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -12.7% lat, -10.9% alloc)",
         "coverage_summary": "1533 tests, 0 skipped",
-        "age_days": 30.2,
+        "age_days": 30.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2178,7 +2178,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-01T12:10:14Z",
+    "checked_at": "2026-12-01T12:15:24Z",
     "onduty_user": "dheerajsngh",
     "total_open_prs": 22,
     "actionable_count": 0
@@ -2905,7 +2905,7 @@
       "review_count": 5,
       "perf_summary": "29/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=0,strategy=SEQUENTIAL}` -11.7% lat, -19.3% alloc)",
       "coverage_summary": "\u2014",
-      "age_days": 31.2,
+      "age_days": 31.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -2992,7 +2992,7 @@
       "review_count": 4,
       "perf_summary": "16/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -12.7% lat, -10.9% alloc)",
       "coverage_summary": "1533 tests, 0 skipped",
-      "age_days": 30.2,
+      "age_days": 30.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
