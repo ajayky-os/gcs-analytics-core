@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T06:55:23Z",
+  "generated_at": "2026-12-02T06:57:58Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 94.86,
-    "total_gate_cpu_hours": 8.82
+    "total_gate_cpu_hours": 8.71
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-02T06:55:23Z",
+    "updated_at": "2026-12-02T06:57:58Z",
     "total_prs_raised": 76,
     "merged_count": 44,
     "open_ready_count": 24,
@@ -1877,7 +1877,7 @@
         "review_count": 2,
         "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
         "coverage_summary": "2401 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.01), branch 79.24% -> 79.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 11.8,
+        "age_days": 11.9,
         "assignee": "animesh-g",
         "commits_behind": 0,
         "is_stale": false,
@@ -2223,8 +2223,8 @@
         "commit_count": 1,
         "comment_count": 3,
         "review_count": 1,
-        "perf_summary": "3/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -7.1% lat, -100.0% alloc)",
-        "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "perf_summary": "6/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -4.8% lat, -100.0% alloc)",
+        "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 0.0,
         "assignee": "ajayky-os",
         "commits_behind": 0,
@@ -2236,7 +2236,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-02T06:55:16Z",
+    "checked_at": "2026-12-02T06:57:51Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 24,
     "actionable_count": 0
@@ -4210,7 +4210,7 @@
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
       "coverage_summary": "2401 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.01), branch 79.24% -> 79.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 11.8,
+      "age_days": 11.9,
       "assignee": "animesh-g",
       "commits_behind": 0,
       "is_stale": false,
@@ -4556,8 +4556,8 @@
       "commit_count": 1,
       "comment_count": 3,
       "review_count": 1,
-      "perf_summary": "3/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -7.1% lat, -100.0% alloc)",
-      "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "perf_summary": "6/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -4.8% lat, -100.0% alloc)",
+      "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 0.0,
       "assignee": "ajayky-os",
       "commits_behind": 0,
@@ -4782,7 +4782,7 @@
         "severity": "minor",
         "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/RandomReadStrategyTest.java:263",
         "finding": "assertThat(retriedChannel).isNotSameInstanceAs(oldChannel) is tautological because oldChannel is the inner TrackingReadChannel from strategy.getCreatedChannels().get(0) while retriedChannel is the outer FaultyTrackingReadChannel wrapper returned by FaultyRandomReadStrategy.openSdkReadChannel(); those references could never be identical even if the old channel were erroneously reused. (The test still non-vacuously verifies non-reuse via getSdkReadChannel() == null and getCreatedChannels().hasSize(2).)",
-        "source": "critic_json"
+        "source": "critic_history"
       },
       {
         "iter": "20261202-034803-validate-positive-read-thread-count",
