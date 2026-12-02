@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T11:10:52Z",
+  "generated_at": "2026-12-02T11:13:45Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 94.86,
-    "total_gate_cpu_hours": 8.7
+    "total_gate_cpu_hours": 8.73
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-02T11:10:52Z",
+    "updated_at": "2026-12-02T11:13:45Z",
     "total_prs_raised": 76,
     "merged_count": 44,
     "open_ready_count": 24,
@@ -746,7 +746,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1539 tests, 0 skipped",
-        "age_days": 31.0,
+        "age_days": 31.1,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2223,7 +2223,7 @@
         "commit_count": 1,
         "comment_count": 3,
         "review_count": 1,
-        "perf_summary": "8/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=1048576,strategy=SEQUENTIAL}` -5.8% lat, -1.6% alloc)",
+        "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -18.1% lat, +0.0% alloc)",
         "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 0.2,
         "assignee": "ajayky-os",
@@ -2236,7 +2236,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-02T11:10:43Z",
+    "checked_at": "2026-12-02T11:13:36Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 24,
     "actionable_count": 0
@@ -2328,8 +2328,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 19,
-    "nit": 30,
-    "total": 99
+    "nit": 31,
+    "total": 100
   },
   "critic_distribution": [
     {
@@ -2344,7 +2344,7 @@
       "blocker": 6,
       "major": 5,
       "minor": 7,
-      "nit": 7
+      "nit": 8
     },
     {
       "cat": "Perf / Alloc / Bench",
@@ -3079,7 +3079,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 31.0,
+      "age_days": 31.1,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4556,7 +4556,7 @@
       "commit_count": 1,
       "comment_count": 3,
       "review_count": 1,
-      "perf_summary": "8/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=1048576,strategy=SEQUENTIAL}` -5.8% lat, -1.6% alloc)",
+      "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -18.1% lat, +0.0% alloc)",
       "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 0.2,
       "assignee": "ajayky-os",
@@ -4783,6 +4783,14 @@
         "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/RandomReadStrategyTest.java:263",
         "finding": "assertThat(retriedChannel).isNotSameInstanceAs(oldChannel) is tautological because oldChannel is the inner TrackingReadChannel from strategy.getCreatedChannels().get(0) while retriedChannel is the outer FaultyTrackingReadChannel wrapper returned by FaultyRandomReadStrategy.openSdkReadChannel(); those references could never be identical even if the old channel were erroneously reused. (The test still non-vacuously verifies non-reuse via getSdkReadChannel() == null and getCreatedChannels().hasSize(2).)",
         "source": "critic_history"
+      },
+      {
+        "iter": "20261202-055051-random-read-strategy-reopen-and-overflow",
+        "pr": "#534",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/RandomReadStrategyTest.java:249",
+        "finding": "The FaultyRandomReadStrategy tests mix inner delegates from getCreatedChannels() with outer wrappers from getFaultyChannel(), which was the source of the earlier tautological assertion. The updated assertion at line 263 is now correct and non-tautological, and oldChannel's delegate close assertions remain valid.",
+        "source": "critic_json"
       },
       {
         "iter": "20261202-034803-validate-positive-read-thread-count",
