@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T08:28:02Z",
+  "generated_at": "2026-12-02T08:40:24Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 94.86,
-    "total_gate_cpu_hours": 8.71
+    "total_gate_cpu_hours": 8.7
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-02T08:28:02Z",
+    "updated_at": "2026-12-02T08:40:24Z",
     "total_prs_raised": 76,
     "merged_count": 44,
     "open_ready_count": 24,
@@ -2223,8 +2223,8 @@
         "commit_count": 1,
         "comment_count": 3,
         "review_count": 1,
-        "perf_summary": "7/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.6% lat, -0.0% alloc)",
-        "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -8.9% lat, -0.0% alloc)",
+        "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 0.1,
         "assignee": "ajayky-os",
         "commits_behind": 0,
@@ -2236,7 +2236,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-02T08:27:56Z",
+    "checked_at": "2026-12-02T08:40:17Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 24,
     "actionable_count": 0
@@ -4556,8 +4556,8 @@
       "commit_count": 1,
       "comment_count": 3,
       "review_count": 1,
-      "perf_summary": "7/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.6% lat, -0.0% alloc)",
-      "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.47% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -8.9% lat, -0.0% alloc)",
+      "coverage_summary": "2842 tests, 0 skipped; cov line 89.70% -> 89.72% (+0.02), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 0.1,
       "assignee": "ajayky-os",
       "commits_behind": 0,
