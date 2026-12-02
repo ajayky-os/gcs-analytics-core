@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T04:27:52Z",
+  "generated_at": "2026-12-02T04:28:19Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 89,
+    "total_iterations_logged": 90,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 1,
-    "substantive_iterations": 87,
-    "unique_upstream_prs": 74,
+    "substantive_iterations": 88,
+    "unique_upstream_prs": 75,
     "merged_upstream_prs": 44,
-    "open_vetted_draft_prs": 22,
+    "open_vetted_draft_prs": 23,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 92.88,
-    "total_gate_cpu_hours": 8.38
+    "total_agent_wall_hours": 93.54,
+    "total_gate_cpu_hours": 8.54
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-02T04:27:52Z",
-    "total_prs_raised": 74,
+    "updated_at": "2026-12-02T04:28:19Z",
+    "total_prs_raised": 75,
     "merged_count": 44,
-    "open_ready_count": 22,
+    "open_ready_count": 23,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
     "acceptance_rate_closed_prs": 0.846,
-    "overall_merge_rate_to_date": 0.595,
+    "overall_merge_rate_to_date": 0.587,
     "median_hours_to_merge": 24.59,
     "p90_hours_to_merge": 126.38,
     "prs": [
@@ -2174,6 +2174,35 @@
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
+      },
+      {
+        "pr_number": 532,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/532",
+        "title": "fix(client): validate positive readThreadCount in GcsFileSystemOptions",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 110,
+        "additions": 108,
+        "deletions": 2,
+        "iter": "20261202-034803-validate-positive-read-thread-count",
+        "created_at": "2026-12-02T04:27:41Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "11/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -8.5% lat, -3.2% alloc)",
+        "coverage_summary": "2845 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.49% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W49",
+        "iso_week": "2026-W49"
       }
     ]
   },
@@ -2259,9 +2288,9 @@
     {
       "iso_week": "2026-W49",
       "wk": "W49",
-      "raised": 3,
+      "raised": 4,
       "merged": 0,
-      "open": 3,
+      "open": 4,
       "closed": 0,
       "halts": 0
     }
@@ -2270,8 +2299,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 18,
-    "nit": 29,
-    "total": 97
+    "nit": 30,
+    "total": 98
   },
   "critic_distribution": [
     {
@@ -2293,7 +2322,7 @@
       "blocker": 10,
       "major": 6,
       "minor": 7,
-      "nit": 11
+      "nit": 12
     },
     {
       "cat": "Tests / Coverage / Git",
@@ -4449,6 +4478,35 @@
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
+    },
+    {
+      "pr_number": 532,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/532",
+      "title": "fix(client): validate positive readThreadCount in GcsFileSystemOptions",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 110,
+      "additions": 108,
+      "deletions": 2,
+      "iter": "20261202-034803-validate-positive-read-thread-count",
+      "created_at": "2026-12-02T04:27:41Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "11/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -8.5% lat, -3.2% alloc)",
+      "coverage_summary": "2845 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.49% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W49",
+      "iso_week": "2026-W49"
     }
   ],
   "perf_and_bug_ledger": {
@@ -4659,6 +4717,14 @@
         "category": "benchmark_validity",
         "finding": "Empty OperationListener callbacks allowed C2 JIT scalar replacement of MetricKey and singletonMap; consuming into a volatile sink corrected recordMetric from 3.0 ns/op to 11.7 ns/op.",
         "source": "pilot_backfill"
+      },
+      {
+        "iter": "20261202-034803-validate-positive-read-thread-count",
+        "pr": "#532",
+        "severity": "nit",
+        "category": "client/src/main/java/com/google/cloud/gcs/analyticscore/client/GcsFileSystemOptions.java:182",
+        "finding": "@throws description starts with uppercase 'If' instead of lowercase 'if' (sibling options classes like GcsCacheOptions use lowercase after @throws).",
+        "source": "critic_json"
       },
       {
         "iter": "20261201-095020-validate-token-server-uri-in-gcs-auth-options-builder",
@@ -5401,19 +5467,19 @@
       "net_saved_swe_days_p50": 37.58
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 22,
-      "raw_counterfactual_hours_p25": 97.34,
-      "raw_counterfactual_hours_p50": 144.02,
+      "open_draft_pr_count": 23,
+      "raw_counterfactual_hours_p25": 101.34,
+      "raw_counterfactual_hours_p50": 150.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.595,
-      "risk_adjusted_hours_p25": 77.38,
-      "risk_adjusted_hours_p50": 114.81
+      "empirical_promoted_merge_rate": 0.587,
+      "risk_adjusted_hours_p25": 80.18,
+      "risk_adjusted_hours_p50": 119.01
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 281.56,
-      "net_saved_hours_p50": 415.42,
-      "net_saved_swe_days_p25": 35.2,
-      "net_saved_swe_days_p50": 51.93
+      "net_saved_hours_p25": 284.36,
+      "net_saved_hours_p50": 419.62,
+      "net_saved_swe_days_p25": 35.55,
+      "net_saved_swe_days_p50": 52.45
     }
   }
 }
