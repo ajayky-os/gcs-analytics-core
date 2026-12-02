@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:56:44Z",
+  "updated_at": "2026-12-02T04:57:56Z",
   "total_prs_raised": 75,
   "merged_count": 44,
   "open_ready_count": 23,
@@ -988,7 +988,7 @@
       "review_count": 5,
       "perf_summary": "4/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -19.3% lat, -4.8% alloc)",
       "coverage_summary": "1698 tests, 0 skipped; cov line 87.03% / branch 73.50% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 26.9,
+      "age_days": 27.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -1336,7 +1336,7 @@
       "review_count": 4,
       "perf_summary": "5/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -7.4% lat, -100.0% alloc)",
       "coverage_summary": "1885 tests, 0 skipped; cov line 87.11% / branch 74.32% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 22.7,
+      "age_days": 22.8,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -2093,7 +2093,7 @@
       "age_days": 1.0,
       "assignee": "dheerajsngh",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
