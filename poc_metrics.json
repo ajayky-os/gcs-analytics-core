@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-03T12:10:38Z",
+  "generated_at": "2026-12-03T12:13:45Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.35
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-03T12:10:38Z",
+    "updated_at": "2026-12-03T12:13:45Z",
     "total_prs_raised": 79,
     "merged_count": 44,
     "open_ready_count": 27,
@@ -717,7 +717,7 @@
         "review_count": 4,
         "perf_summary": "16/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -12.7% lat, -10.9% alloc)",
         "coverage_summary": "1533 tests, 0 skipped",
-        "age_days": 32.2,
+        "age_days": 32.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2323,7 +2323,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-03T12:10:29Z",
+    "checked_at": "2026-12-03T12:13:36Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 25,
     "actionable_count": 0
@@ -3137,7 +3137,7 @@
       "review_count": 4,
       "perf_summary": "16/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -12.7% lat, -10.9% alloc)",
       "coverage_summary": "1533 tests, 0 skipped",
-      "age_days": 32.2,
+      "age_days": 32.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
