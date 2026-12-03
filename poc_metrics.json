@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-03T04:40:24Z",
+  "generated_at": "2026-12-03T04:43:10Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.12
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-03T04:40:24Z",
+    "updated_at": "2026-12-03T04:43:10Z",
     "total_prs_raised": 78,
     "merged_count": 44,
     "open_ready_count": 26,
@@ -2294,7 +2294,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-03T04:40:18Z",
+    "checked_at": "2026-12-03T04:43:03Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 24,
     "actionable_count": 0
