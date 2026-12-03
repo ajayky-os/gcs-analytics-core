@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-03T15:12:33Z",
+  "generated_at": "2026-12-03T15:14:57Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.46
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-03T15:12:33Z",
+    "updated_at": "2026-12-03T15:14:57Z",
     "total_prs_raised": 79,
     "merged_count": 44,
     "open_ready_count": 27,
@@ -1471,7 +1471,7 @@
         "review_count": 1,
         "perf_summary": "8/45 IMPROVED (top: `SmallObjectCacheBenchmark.coldRead` -12.5% lat, +0.0% alloc)",
         "coverage_summary": "1816 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.39% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 22.4,
+        "age_days": 22.5,
         "assignee": "prudhvimaharishi",
         "commits_behind": 0,
         "is_stale": false,
@@ -2083,7 +2083,7 @@
         "age_days": 5.5,
         "assignee": "dheerajsngh",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W48",
         "iso_week": "2026-W48"
@@ -2140,7 +2140,7 @@
         "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 2.4,
         "assignee": "dheerajsngh",
-        "commits_behind": 1,
+        "commits_behind": 0,
         "is_stale": true,
         "has_conflict": false,
         "week": "W49",
@@ -2323,7 +2323,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-03T15:10:54Z",
+    "checked_at": "2026-12-03T15:14:49Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 25,
     "actionable_count": 0
@@ -3891,7 +3891,7 @@
       "review_count": 1,
       "perf_summary": "8/45 IMPROVED (top: `SmallObjectCacheBenchmark.coldRead` -12.5% lat, +0.0% alloc)",
       "coverage_summary": "1816 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.39% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 22.4,
+      "age_days": 22.5,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
       "is_stale": false,
@@ -4503,7 +4503,7 @@
       "age_days": 5.5,
       "assignee": "dheerajsngh",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W48",
       "iso_week": "2026-W48"
@@ -4560,7 +4560,7 @@
       "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 2.4,
       "assignee": "dheerajsngh",
-      "commits_behind": 1,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W49",
