@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-04T03:29:50Z",
+  "generated_at": "2026-12-04T03:33:19Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.46
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-04T03:29:50Z",
+    "updated_at": "2026-12-04T03:33:19Z",
     "total_prs_raised": 79,
     "merged_count": 44,
     "open_ready_count": 27,
@@ -253,7 +253,7 @@
         "review_count": 2,
         "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
         "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 37.5,
+        "age_days": 37.6,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2323,7 +2323,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-04T03:29:42Z",
+    "checked_at": "2026-12-04T03:33:10Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 25,
     "actionable_count": 0
@@ -2673,7 +2673,7 @@
       "review_count": 2,
       "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
       "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 37.5,
+      "age_days": 37.6,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
