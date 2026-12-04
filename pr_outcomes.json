@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:56:19Z",
+  "updated_at": "2026-12-04T17:59:46Z",
   "total_prs_raised": 81,
   "merged_count": 44,
   "open_ready_count": 29,
@@ -1916,7 +1916,7 @@
       "review_count": 6,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
       "coverage_summary": "2811 tests, 0 skipped",
-      "age_days": 8.5,
+      "age_days": 8.6,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
