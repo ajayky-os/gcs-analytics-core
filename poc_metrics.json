@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-05T22:11:21Z",
+  "generated_at": "2026-12-05T22:15:13Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 10.03
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-05T22:11:21Z",
+    "updated_at": "2026-12-05T22:15:13Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -2138,7 +2138,7 @@
         "review_count": 1,
         "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
         "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 4.6,
+        "age_days": 4.7,
         "assignee": "dheerajsngh",
         "commits_behind": 0,
         "is_stale": false,
@@ -2254,7 +2254,7 @@
         "review_count": 1,
         "perf_summary": "4/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=1048576,strategy=SEQUENTIAL}` -4.5% lat, -0.8% alloc)",
         "coverage_summary": "2846 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 3.4,
+        "age_days": 3.5,
         "assignee": "ajayky-os",
         "commits_behind": 1,
         "is_stale": true,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-05T22:11:12Z",
+    "checked_at": "2026-12-05T22:15:05Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4645,7 +4645,7 @@
       "review_count": 1,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
       "coverage_summary": "2839 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 4.6,
+      "age_days": 4.7,
       "assignee": "dheerajsngh",
       "commits_behind": 0,
       "is_stale": false,
@@ -4761,7 +4761,7 @@
       "review_count": 1,
       "perf_summary": "4/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=1048576,strategy=SEQUENTIAL}` -4.5% lat, -0.8% alloc)",
       "coverage_summary": "2846 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.50% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 3.4,
+      "age_days": 3.5,
       "assignee": "ajayky-os",
       "commits_behind": 1,
       "is_stale": true,
