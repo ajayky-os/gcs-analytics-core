@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:11:31Z",
+  "updated_at": "2026-12-05T03:15:01Z",
   "total_prs_raised": 81,
   "merged_count": 44,
   "open_ready_count": 29,
@@ -1452,7 +1452,7 @@
       "review_count": 1,
       "perf_summary": "8/45 IMPROVED (top: `SmallObjectCacheBenchmark.coldRead` -12.5% lat, +0.0% alloc)",
       "coverage_summary": "1816 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.39% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 23.9,
+      "age_days": 24.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
