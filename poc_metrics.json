@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-06T18:56:25Z",
+  "generated_at": "2026-12-06T18:59:51Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 10.03
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-06T18:56:25Z",
+    "updated_at": "2026-12-06T18:59:51Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -1761,7 +1761,7 @@
         "review_count": 3,
         "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
         "coverage_summary": "exit 1; 69 failures, 362 errors of 1292 tests",
-        "age_days": 18.3,
+        "age_days": 18.4,
         "assignee": "animesh-g",
         "commits_behind": 0,
         "is_stale": false,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-06T18:56:15Z",
+    "checked_at": "2026-12-06T18:59:45Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4268,7 +4268,7 @@
       "review_count": 3,
       "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
       "coverage_summary": "exit 1; 69 failures, 362 errors of 1292 tests",
-      "age_days": 18.3,
+      "age_days": 18.4,
       "assignee": "animesh-g",
       "commits_behind": 0,
       "is_stale": false,
