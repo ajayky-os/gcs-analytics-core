@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-07T16:11:26Z",
+  "generated_at": "2026-12-07T16:12:37Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.69
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-07T16:11:26Z",
+    "updated_at": "2026-12-07T16:12:37Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -949,7 +949,7 @@
         "review_count": 4,
         "perf_summary": "\u2014",
         "coverage_summary": "1647 tests, 0 skipped; cov line 86.81% / branch 72.48% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 33.2,
+        "age_days": 33.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2286,7 +2286,7 @@
         "age_days": 4.5,
         "assignee": "ajayky-os",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
@@ -2314,7 +2314,7 @@
         "coverage_summary": "2841 tests, 0 skipped; cov line 89.70% -> 89.70% (+0.00), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 4.4,
         "assignee": "ajayky-os",
-        "commits_behind": 1,
+        "commits_behind": 0,
         "is_stale": true,
         "has_conflict": false,
         "week": "W49",
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-07T16:09:52Z",
+    "checked_at": "2026-12-07T16:12:27Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -3465,7 +3465,7 @@
       "review_count": 4,
       "perf_summary": "\u2014",
       "coverage_summary": "1647 tests, 0 skipped; cov line 86.81% / branch 72.48% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 33.2,
+      "age_days": 33.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4802,7 +4802,7 @@
       "age_days": 4.5,
       "assignee": "ajayky-os",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
@@ -4830,7 +4830,7 @@
       "coverage_summary": "2841 tests, 0 skipped; cov line 89.70% -> 89.70% (+0.00), branch 80.47% -> 80.51% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 4.4,
       "assignee": "ajayky-os",
-      "commits_behind": 1,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W49",
