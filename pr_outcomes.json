@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:24:47Z",
+  "updated_at": "2026-12-07T17:28:30Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -2264,7 +2264,7 @@
       "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=256}` -7.3% lat, -0.0% alloc)",
       "coverage_summary": "2847 tests, 0 skipped; cov line 89.70% -> 89.71% (+0.01), branch 80.47% -> 80.49% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 4.5,
+      "age_days": 4.6,
       "assignee": "ajayky-os",
       "commits_behind": 0,
       "is_stale": false,
