@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T10:42:53Z",
+  "checked_at": "2026-12-08T10:47:05Z",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "main_sha": "97446499b3f1cf31aa81b3335af02feab15179ad",
   "onduty": {
@@ -21,7 +21,7 @@
     "robot_ready": true
   },
   "total_open_prs": 23,
-  "actionable_count": 1,
+  "actionable_count": 0,
   "auto_rebased_count": 0,
   "auto_merged_count": 0,
   "newly_recorded_rejections": [],
@@ -49,7 +49,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 1.4,
+      "hours_since_update": 1.5,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -119,7 +119,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.6,
+      "hours_since_update": 0.7,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -154,7 +154,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.5,
+      "hours_since_update": 0.6,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -189,7 +189,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.4,
+      "hours_since_update": 0.5,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -224,7 +224,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.4,
+      "hours_since_update": 0.5,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -259,7 +259,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.3,
+      "hours_since_update": 0.4,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -269,30 +269,7 @@
       "action_required": false,
       "unaddressed_comments": [],
       "failing_checks": [],
-      "transient_checks": [
-        {
-          "name": "presubmits / hermetic-benchmarks",
-          "state": "ERROR",
-          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/5dc4e9d4-1fcc-4d45-92ff-a3980b7ab028",
-          "build_id": "5dc4e9d4-1fcc-4d45-92ff-a3980b7ab028",
-          "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": null,
-          "already_rebuilt": true,
-          "rebuild_cap_reached": false,
-          "log_excerpt": "cutor.lambda$start$0(PipelineBuildExecutor.java:67)\n\tat java.base/java.util.concurrent.FutureTask.run(Unknown Source)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)\n\tat java.base/java.lang.Thread.run(Unknown Source)\n\n[02:16:31 PST] Updating SpongeV2 invocation.\n[02:16:35 PST] Build does not log to ResultStore. Skipping ResultStore update. Note that Bazel may still log to ResultStore."
-        },
-        {
-          "name": "presubmits / compilation",
-          "state": "FAILURE",
-          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/dbc647ad-aab2-449c-8235-751a397d7f48",
-          "build_id": "dbc647ad-aab2-449c-8235-751a397d7f48",
-          "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": null,
-          "already_rebuilt": true,
-          "rebuild_cap_reached": false,
-          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
-        }
-      ]
+      "transient_checks": []
     },
     {
       "pr_number": 507,
@@ -329,17 +306,6 @@
       "failing_checks": [],
       "transient_checks": [
         {
-          "name": "presubmits / compilation",
-          "state": "FAILURE",
-          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/d6d65536-ec44-4b65-8b50-b88d247ba0bc",
-          "build_id": "d6d65536-ec44-4b65-8b50-b88d247ba0bc",
-          "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": null,
-          "already_rebuilt": true,
-          "rebuild_cap_reached": false,
-          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
-        },
-        {
           "name": "presubmits / hermetic-benchmarks",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/d484624d-37a1-46cb-a1fc-95988a085d72",
@@ -356,7 +322,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/e5d6bc02-3d24-4b9b-85ff-2c77f4155be0",
           "build_id": "e5d6bc02-3d24-4b9b-85ff-2c77f4155be0",
           "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": "cd5c955b-29ff-40b7-83c7-b0a1ca2f0fb8",
+          "rebuilt_as": null,
           "already_rebuilt": true,
           "rebuild_cap_reached": false,
           "log_excerpt": "wget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
@@ -386,7 +352,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.1,
+      "hours_since_update": 0.2,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -403,7 +369,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/e83ca839-1e50-4f2e-a034-a41f5c7cbb7e",
           "build_id": "e83ca839-1e50-4f2e-a034-a41f5c7cbb7e",
           "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": "3ae49422-97c5-4193-864a-84ff0581a02f",
+          "rebuilt_as": null,
           "already_rebuilt": true,
           "rebuild_cap_reached": false,
           "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
@@ -414,7 +380,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/2cd5c0a6-2d4d-4f72-92dc-71c6fc844624",
           "build_id": "2cd5c0a6-2d4d-4f72-92dc-71c6fc844624",
           "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": "7f4c6459-a9d8-4af9-8ce2-847106f706c4",
+          "rebuilt_as": null,
           "already_rebuilt": true,
           "rebuild_cap_reached": false,
           "log_excerpt": "ching latest main baseline results from gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json...\nCopying gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json to file:///b/f/w/src/results/master_results.json\n  \n\nRunning hermetic benchmarks on PR (#508, commit 9f42398b25d6895f4ddb169e6740fd184b02ecb7)...\nBuilding the JMH benchmark JAR...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
@@ -425,8 +391,8 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/27051ca4-d5b1-49a8-b979-0dd9158f2aed",
           "build_id": "27051ca4-d5b1-49a8-b979-0dd9158f2aed",
           "classification": "TRANSIENT_INFRA",
-          "rebuilt_as": null,
-          "already_rebuilt": false,
+          "rebuilt_as": "b5be7083-c6e4-42d9-96a4-a1ac1cb7063f",
+          "already_rebuilt": true,
           "rebuild_cap_reached": false,
           "log_excerpt": "wget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         }
@@ -455,25 +421,16 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.1,
+      "hours_since_update": 0.0,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
       "needs_comment_fix": false,
-      "needs_check_fix": true,
+      "needs_check_fix": false,
       "maintenance_in_progress": false,
-      "action_required": true,
+      "action_required": false,
       "unaddressed_comments": [],
-      "failing_checks": [
-        {
-          "name": "presubmits / hermetic-benchmarks",
-          "state": "FAILURE",
-          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/57b6400c-e695-42b8-9c40-f3fb7934c5a0",
-          "build_id": "57b6400c-e695-42b8-9c40-f3fb7934c5a0",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
-        }
-      ],
+      "failing_checks": [],
       "transient_checks": [
         {
           "name": "presubmits / compilation",
@@ -481,10 +438,32 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/ff36c7f2-cc1a-4e98-b978-ea5a949abfba",
           "build_id": "ff36c7f2-cc1a-4e98-b978-ea5a949abfba",
           "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": "89e09a9f-964b-4d4b-b1dc-a6819578ec8a",
+          "already_rebuilt": true,
+          "rebuild_cap_reached": false,
+          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+        },
+        {
+          "name": "presubmits / hermetic-benchmarks",
+          "state": "FAILURE",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/57b6400c-e695-42b8-9c40-f3fb7934c5a0",
+          "build_id": "57b6400c-e695-42b8-9c40-f3fb7934c5a0",
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": "ab82b75f-0083-49ee-9259-409230d4aa37",
+          "already_rebuilt": true,
+          "rebuild_cap_reached": false,
+          "log_excerpt": "ching latest main baseline results from gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json...\nCopying gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json to file:///b/f/w/src/results/master_results.json\n  \n\nRunning hermetic benchmarks on PR (#509, commit f683c770d1209eedda5877dac6d72665e88833d3)...\nBuilding the JMH benchmark JAR...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+        },
+        {
+          "name": "presubmits / integration-tests",
+          "state": "FAILURE",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/6a2cdddc-bd2a-41ac-be62-d6b7d9bed554",
+          "build_id": "6a2cdddc-bd2a-41ac-be62-d6b7d9bed554",
+          "classification": "TRANSIENT_INFRA",
           "rebuilt_as": null,
           "already_rebuilt": false,
           "rebuild_cap_reached": false,
-          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+          "log_excerpt": "wget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         }
       ]
     },
@@ -511,7 +490,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.6,
+      "hours_since_update": 0.0,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -521,7 +500,41 @@
       "action_required": false,
       "unaddressed_comments": [],
       "failing_checks": [],
-      "transient_checks": []
+      "transient_checks": [
+        {
+          "name": "presubmits / compilation",
+          "state": "FAILURE",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/fe298d7e-60b0-4f4e-9db3-cf3577647a5d",
+          "build_id": "fe298d7e-60b0-4f4e-9db3-cf3577647a5d",
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": false,
+          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+        },
+        {
+          "name": "presubmits / hermetic-benchmarks",
+          "state": "FAILURE",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/a14b1eb6-0604-4d35-90d4-4785da2c80a6",
+          "build_id": "a14b1eb6-0604-4d35-90d4-4785da2c80a6",
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": false,
+          "log_excerpt": "ching latest main baseline results from gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json...\nCopying gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json to file:///b/f/w/src/results/master_results.json\n  \n\nRunning hermetic benchmarks on PR (#512, commit 6a1ccd43a46251d2bb854da9af62b746ca7e61f5)...\nBuilding the JMH benchmark JAR...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+        },
+        {
+          "name": "presubmits / integration-tests",
+          "state": "FAILURE",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/78701b90-4c57-4c65-b2f6-925c55dfd4a3",
+          "build_id": "78701b90-4c57-4c65-b2f6-925c55dfd4a3",
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": false,
+          "log_excerpt": "wget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
+        }
+      ]
     },
     {
       "pr_number": 524,
@@ -546,7 +559,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.6,
+      "hours_since_update": 18.7,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -581,7 +594,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 116.0,
+      "hours_since_update": 116.1,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -616,7 +629,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.6,
+      "hours_since_update": 18.7,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -651,7 +664,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 24.3,
+      "hours_since_update": 24.4,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -686,7 +699,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.5,
+      "hours_since_update": 18.6,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -721,7 +734,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.5,
+      "hours_since_update": 18.6,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -756,7 +769,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.4,
+      "hours_since_update": 18.5,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -826,7 +839,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.2,
+      "hours_since_update": 18.3,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -861,7 +874,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 102.0,
+      "hours_since_update": 102.1,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -896,7 +909,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 97.5,
+      "hours_since_update": 97.6,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -931,7 +944,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 78.2,
+      "hours_since_update": 78.3,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
