@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:57:03Z",
+  "updated_at": "2026-12-08T16:00:03Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -2064,7 +2064,7 @@
       "age_days": 10.5,
       "assignee": "dheerajsngh",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W48",
       "iso_week": "2026-W48"
@@ -2122,7 +2122,7 @@
       "age_days": 7.4,
       "assignee": "dheerajsngh",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"

@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T15:57:03Z",
+  "generated_at": "2026-12-08T16:00:03Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.69
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-08T15:57:03Z",
+    "updated_at": "2026-12-08T16:00:03Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -2083,7 +2083,7 @@
         "age_days": 10.5,
         "assignee": "dheerajsngh",
         "commits_behind": 1,
-        "is_stale": false,
+        "is_stale": true,
         "has_conflict": false,
         "week": "W48",
         "iso_week": "2026-W48"
@@ -2141,7 +2141,7 @@
         "age_days": 7.4,
         "assignee": "dheerajsngh",
         "commits_behind": 1,
-        "is_stale": false,
+        "is_stale": true,
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-08T15:56:55Z",
+    "checked_at": "2026-12-08T15:59:55Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4599,7 +4599,7 @@
       "age_days": 10.5,
       "assignee": "dheerajsngh",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W48",
       "iso_week": "2026-W48"
@@ -4657,7 +4657,7 @@
       "age_days": 7.4,
       "assignee": "dheerajsngh",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
