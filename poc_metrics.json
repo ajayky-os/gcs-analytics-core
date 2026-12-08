@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T07:40:20Z",
+  "generated_at": "2026-12-08T07:42:17Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.69
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-08T07:40:20Z",
+    "updated_at": "2026-12-08T07:42:17Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -601,7 +601,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1490 tests, 0 skipped; cov line 85.76% -> 85.78% (+0.02), branch 69.53% -> 69.62% (+0.10); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 38.1,
+        "age_days": 38.2,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1848,7 +1848,7 @@
         "review_count": 1,
         "perf_summary": "11/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -16.7% lat, -0.0% alloc)",
         "coverage_summary": "2356 tests, 0 skipped; cov line 89.09% -> 89.21% (+0.12), branch 79.20% -> 79.60% (+0.39); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 18.0,
+        "age_days": 18.1,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-08T07:40:10Z",
+    "checked_at": "2026-12-08T07:42:10Z",
     "onduty_user": "ajayky-os",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -3117,7 +3117,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1490 tests, 0 skipped; cov line 85.76% -> 85.78% (+0.02), branch 69.53% -> 69.62% (+0.10); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 38.1,
+      "age_days": 38.2,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4364,7 +4364,7 @@
       "review_count": 1,
       "perf_summary": "11/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -16.7% lat, -0.0% alloc)",
       "coverage_summary": "2356 tests, 0 skipped; cov line 89.09% -> 89.21% (+0.12), branch 79.20% -> 79.60% (+0.39); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 18.0,
+      "age_days": 18.1,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
