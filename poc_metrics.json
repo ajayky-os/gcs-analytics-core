@@ -1,14 +1,14 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T03:31:32Z",
+  "generated_at": "2026-12-08T03:35:40Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 105,
+    "total_iterations_logged": 106,
     "smoke_iterations_excluded": 2,
-    "error_or_quota_halted_iterations": 9,
-    "substantive_iterations": 103,
+    "error_or_quota_halted_iterations": 10,
+    "substantive_iterations": 104,
     "unique_upstream_prs": 82,
     "merged_upstream_prs": 44,
     "open_vetted_draft_prs": 30,
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.69
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-08T03:31:32Z",
+    "updated_at": "2026-12-08T03:35:40Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -253,7 +253,7 @@
         "review_count": 2,
         "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
         "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 41.5,
+        "age_days": 41.6,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1935,7 +1935,7 @@
         "review_count": 6,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
         "coverage_summary": "2811 tests, 0 skipped",
-        "age_days": 11.9,
+        "age_days": 12.0,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2504,7 +2504,7 @@
       "merged": 0,
       "open": 0,
       "closed": 0,
-      "halts": 3
+      "halts": 4
     }
   ],
   "critic_by_severity": {
@@ -2769,7 +2769,7 @@
       "review_count": 2,
       "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
       "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 41.5,
+      "age_days": 41.6,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4451,7 +4451,7 @@
       "review_count": 6,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
       "coverage_summary": "2811 tests, 0 skipped",
-      "age_days": 11.9,
+      "age_days": 12.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
