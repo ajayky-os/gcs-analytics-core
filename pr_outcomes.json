@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:55:46Z",
+  "updated_at": "2026-12-09T06:58:43Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -1858,7 +1858,7 @@
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
       "coverage_summary": "2401 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.01), branch 79.24% -> 79.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 18.8,
+      "age_days": 18.9,
       "assignee": "animesh-g",
       "commits_behind": 0,
       "is_stale": false,
