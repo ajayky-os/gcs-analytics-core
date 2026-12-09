@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-09T16:29:04Z",
+  "generated_at": "2026-12-09T16:41:05Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.58
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-09T16:29:04Z",
+    "updated_at": "2026-12-09T16:41:05Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -1761,7 +1761,7 @@
         "review_count": 3,
         "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
         "coverage_summary": "exit 1; 69 failures, 362 errors of 1292 tests",
-        "age_days": 21.2,
+        "age_days": 21.3,
         "assignee": "animesh-g",
         "commits_behind": 3,
         "is_stale": true,
@@ -1877,7 +1877,7 @@
         "review_count": 2,
         "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
         "coverage_summary": "2401 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.01), branch 79.24% -> 79.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 19.2,
+        "age_days": 19.3,
         "assignee": "animesh-g",
         "commits_behind": 3,
         "is_stale": true,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-09T16:28:55Z",
+    "checked_at": "2026-12-09T16:40:55Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4277,7 +4277,7 @@
       "review_count": 3,
       "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
       "coverage_summary": "exit 1; 69 failures, 362 errors of 1292 tests",
-      "age_days": 21.2,
+      "age_days": 21.3,
       "assignee": "animesh-g",
       "commits_behind": 3,
       "is_stale": true,
@@ -4393,7 +4393,7 @@
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
       "coverage_summary": "2401 tests, 0 skipped; cov line 89.13% -> 89.14% (+0.01), branch 79.24% -> 79.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 19.2,
+      "age_days": 19.3,
       "assignee": "animesh-g",
       "commits_behind": 3,
       "is_stale": true,
