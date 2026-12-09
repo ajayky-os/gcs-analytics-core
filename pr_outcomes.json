@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:12:11Z",
+  "updated_at": "2026-12-09T10:15:41Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -1658,7 +1658,7 @@
       "age_days": 26.2,
       "assignee": "prudhvimaharishi",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -1687,7 +1687,7 @@
       "age_days": 26.0,
       "assignee": "prudhvimaharishi",
       "commits_behind": 1,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -2119,7 +2119,7 @@
       "review_count": 1,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
       "coverage_summary": "2881 tests, 0 skipped",
-      "age_days": 8.1,
+      "age_days": 8.2,
       "assignee": "dheerajsngh",
       "commits_behind": 2,
       "is_stale": true,
