@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:12:30Z",
+  "updated_at": "2026-12-09T09:14:01Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -1541,8 +1541,8 @@
       "coverage_summary": "1876 tests, 0 skipped; cov line 86.99% -> 86.99% (+0.00), branch 74.07% -> 74.11% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 27.2,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 1,
-      "is_stale": false,
+      "commits_behind": 0,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -1571,7 +1571,7 @@
       "age_days": 27.1,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
