@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T10:43:38Z",
+  "generated_at": "2026-12-10T11:00:39Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 7.76
+    "total_gate_cpu_hours": 8.0
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T10:43:38Z",
+    "updated_at": "2026-12-10T11:00:39Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -253,7 +253,7 @@
         "review_count": 2,
         "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
         "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 43.8,
+        "age_days": 43.9,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1789,7 +1789,7 @@
         "comment_count": 3,
         "review_count": 3,
         "perf_summary": "24/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -19.3% lat, -0.0% alloc)",
-        "coverage_summary": "3293 tests, 0 skipped",
+        "coverage_summary": "3338 tests, 0 skipped; cov line 90.69% / branch 82.55% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 21.2,
         "assignee": "animesh-g",
         "commits_behind": 1,
@@ -1935,7 +1935,7 @@
         "review_count": 6,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
         "coverage_summary": "2811 tests, 0 skipped",
-        "age_days": 14.2,
+        "age_days": 14.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2194,8 +2194,8 @@
         "commit_count": 1,
         "comment_count": 3,
         "review_count": 2,
-        "perf_summary": "9/45 IMPROVED (top: `HermeticInputStreamBenchmark.readTailWithFooterPrefetch{objectSize=16777216}` -7.4% lat, -0.0% alloc)",
-        "coverage_summary": "3338 tests, 0 skipped; cov line 90.88% -> 90.67% (-0.20), branch 82.82% -> 82.54% (-0.28)",
+        "perf_summary": "6/45 IMPROVED (top: `FooterPrefetchBenchmark.readFooterUnknownSize{prefetchEnabled=true}` -11.1% lat, -0.0% alloc)",
+        "coverage_summary": "3338 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.54% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 8.3,
         "assignee": "ajayky-os",
         "commits_behind": 1,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T10:43:31Z",
+    "checked_at": "2026-12-10T11:00:23Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 26,
     "actionable_count": 0
@@ -2510,9 +2510,9 @@
   "critic_by_severity": {
     "blocker": 31,
     "major": 19,
-    "minor": 19,
-    "nit": 35,
-    "total": 104
+    "minor": 20,
+    "nit": 36,
+    "total": 106
   },
   "critic_distribution": [
     {
@@ -2533,8 +2533,8 @@
       "cat": "Perf / Alloc / Bench",
       "blocker": 10,
       "major": 6,
-      "minor": 7,
-      "nit": 13
+      "minor": 8,
+      "nit": 14
     },
     {
       "cat": "Tests / Coverage / Git",
@@ -2769,7 +2769,7 @@
       "review_count": 2,
       "perf_summary": "9/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=4096,strategy=RANDOM}` -73.3% lat, -93.3% alloc)",
       "coverage_summary": "1310 tests, 0 skipped; cov line 85.11% -> 85.13% (+0.02), branch 67.34% -> 67.37% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 43.8,
+      "age_days": 43.9,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4305,7 +4305,7 @@
       "comment_count": 3,
       "review_count": 3,
       "perf_summary": "24/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -19.3% lat, -0.0% alloc)",
-      "coverage_summary": "3293 tests, 0 skipped",
+      "coverage_summary": "3338 tests, 0 skipped; cov line 90.69% / branch 82.55% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 21.2,
       "assignee": "animesh-g",
       "commits_behind": 1,
@@ -4451,7 +4451,7 @@
       "review_count": 6,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.positionedReads{objectSize=1048576}` -9.2% lat, +0.1% alloc)",
       "coverage_summary": "2811 tests, 0 skipped",
-      "age_days": 14.2,
+      "age_days": 14.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4710,8 +4710,8 @@
       "commit_count": 1,
       "comment_count": 3,
       "review_count": 2,
-      "perf_summary": "9/45 IMPROVED (top: `HermeticInputStreamBenchmark.readTailWithFooterPrefetch{objectSize=16777216}` -7.4% lat, -0.0% alloc)",
-      "coverage_summary": "3338 tests, 0 skipped; cov line 90.88% -> 90.67% (-0.20), branch 82.82% -> 82.54% (-0.28)",
+      "perf_summary": "6/45 IMPROVED (top: `FooterPrefetchBenchmark.readFooterUnknownSize{prefetchEnabled=true}` -11.1% lat, -0.0% alloc)",
+      "coverage_summary": "3338 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.54% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 8.3,
       "assignee": "ajayky-os",
       "commits_behind": 1,
@@ -5292,6 +5292,22 @@
         "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/GoogleCloudStorageInputStreamTest.java:976",
         "finding": "Narrowing `stream.read()` via `(byte) footerByte` works at index 990 (`testData[990] == -34 != -1`), though comparing unsigned `int` values avoids collapsing EOF `-1` and `0xFF` if the test offset were ever changed.",
         "source": "critic_history"
+      },
+      {
+        "iter": "20261119-055825-skip-inapplicable-optimizers-on-open",
+        "pr": "#508",
+        "severity": "minor",
+        "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/GoogleCloudStorageInputStreamTest.java:1525",
+        "finding": "The rebase conflict resolution explicitly skips PredictivePrefetchOptimizer when SmallObjectOptimizer is applicable, but the new small-file preference test (create_bothOptimizersEnabledForSmallFile_prefersSmallObjectOptimizer) only enables small-object cache and footer prefetch without enabling GcsPrefetchOptions.",
+        "source": "critic_json"
+      },
+      {
+        "iter": "20261119-055825-skip-inapplicable-optimizers-on-open",
+        "pr": "#508",
+        "severity": "nit",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/GoogleCloudStorageInputStream.java:364",
+        "finding": "rawChannel is opened before gcsFileSystem.getCacheManager() and SmartReadChannel.Builder.build(); if either throws a runtime error, rawChannel is not closed before propagating (build() already ran after open() on main, while getCacheManager() previously ran before open()).",
+        "source": "critic_json"
       },
       {
         "iter": "20261118-100349-small-object-optimizer-vectored-ranges",
