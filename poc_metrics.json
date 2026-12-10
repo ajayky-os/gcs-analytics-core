@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T09:17:55Z",
+  "generated_at": "2026-12-10T09:22:43Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 8.57
+    "total_gate_cpu_hours": 8.37
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T09:17:55Z",
+    "updated_at": "2026-12-10T09:22:43Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -1877,7 +1877,7 @@
         "review_count": 2,
         "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
         "coverage_summary": "3285 tests, 0 skipped",
-        "age_days": 19.9,
+        "age_days": 20.0,
         "assignee": "animesh-g",
         "commits_behind": 0,
         "is_stale": false,
@@ -2079,11 +2079,11 @@
         "comment_count": 3,
         "review_count": 1,
         "perf_summary": "10/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -6.0% lat, -0.0% alloc)",
-        "coverage_summary": "2792 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.32% (-0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3285 tests, 0 skipped",
         "age_days": 12.2,
         "assignee": "dheerajsngh",
-        "commits_behind": 4,
-        "is_stale": true,
+        "commits_behind": 0,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W48",
         "iso_week": "2026-W48"
@@ -2401,8 +2401,8 @@
         "coverage_summary": "3286 tests, 0 skipped",
         "age_days": 5.2,
         "assignee": "ajayky-os",
-        "commits_behind": 2,
-        "is_stale": true,
+        "commits_behind": 0,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
@@ -2410,10 +2410,10 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T09:17:47Z",
+    "checked_at": "2026-12-10T09:22:31Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
-    "actionable_count": 9
+    "actionable_count": 0
   },
   "bugs_summary": {
     "component_id": null,
@@ -4393,7 +4393,7 @@
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
       "coverage_summary": "3285 tests, 0 skipped",
-      "age_days": 19.9,
+      "age_days": 20.0,
       "assignee": "animesh-g",
       "commits_behind": 0,
       "is_stale": false,
@@ -4595,11 +4595,11 @@
       "comment_count": 3,
       "review_count": 1,
       "perf_summary": "10/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -6.0% lat, -0.0% alloc)",
-      "coverage_summary": "2792 tests, 0 skipped; cov line 89.68% -> 89.68% (+0.00), branch 80.35% -> 80.32% (-0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3285 tests, 0 skipped",
       "age_days": 12.2,
       "assignee": "dheerajsngh",
-      "commits_behind": 4,
-      "is_stale": true,
+      "commits_behind": 0,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W48",
       "iso_week": "2026-W48"
@@ -4917,8 +4917,8 @@
       "coverage_summary": "3286 tests, 0 skipped",
       "age_days": 5.2,
       "assignee": "ajayky-os",
-      "commits_behind": 2,
-      "is_stale": true,
+      "commits_behind": 0,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
@@ -5243,7 +5243,7 @@
         "severity": "nit",
         "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/AdaptiveReadStrategyTest.java:359",
         "finding": "InMemoryStorage is populated with new byte[4 * KB] (4096 bytes) while the shared itemInfo field declares size 1000. It does not affect this test because reads stay within offset 130, but keeping fixture sizes consistent avoids confusion for future edits.",
-        "source": "critic_json"
+        "source": "critic_history"
       },
       {
         "iter": "20261120-060013-telemetry-compact-metrics-map",
