@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T08:52:58Z",
+  "generated_at": "2026-12-10T08:55:38Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 9.64
+    "total_gate_cpu_hours": 9.47
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T08:52:58Z",
+    "updated_at": "2026-12-10T08:55:38Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -224,7 +224,7 @@
         "review_count": 4,
         "perf_summary": "\u2014",
         "coverage_summary": "1308 tests, 0 skipped; cov line 85.11% -> 85.11% (+0.00), branch 67.34% -> 67.34% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 44.9,
+        "age_days": 45.0,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2340,7 +2340,7 @@
         "comment_count": 3,
         "review_count": 2,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -10.0% lat, +0.0% alloc)",
-        "coverage_summary": "2882 tests, 0 skipped; cov line 89.88% -> 89.91% (+0.03), branch 80.84% -> 80.92% (+0.09); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3288 tests, 0 skipped",
         "age_days": 6.2,
         "assignee": "ajayky-os",
         "commits_behind": 4,
@@ -2410,10 +2410,10 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T08:52:57Z",
+    "checked_at": "2026-12-10T08:55:30Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
-    "actionable_count": 15
+    "actionable_count": 0
   },
   "bugs_summary": {
     "component_id": null,
@@ -2740,7 +2740,7 @@
       "review_count": 4,
       "perf_summary": "\u2014",
       "coverage_summary": "1308 tests, 0 skipped; cov line 85.11% -> 85.11% (+0.00), branch 67.34% -> 67.34% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 44.9,
+      "age_days": 45.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4856,7 +4856,7 @@
       "comment_count": 3,
       "review_count": 2,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -10.0% lat, +0.0% alloc)",
-      "coverage_summary": "2882 tests, 0 skipped; cov line 89.88% -> 89.91% (+0.03), branch 80.84% -> 80.92% (+0.09); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3288 tests, 0 skipped",
       "age_days": 6.2,
       "assignee": "ajayky-os",
       "commits_behind": 4,
