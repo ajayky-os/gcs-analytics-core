@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:00:39Z",
+  "updated_at": "2026-12-10T11:10:26Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -872,7 +872,7 @@
       "review_count": 9,
       "perf_summary": "\u2014",
       "coverage_summary": "1658 tests, 0 skipped",
-      "age_days": 36.2,
+      "age_days": 36.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -1773,9 +1773,9 @@
       "coverage_summary": "3338 tests, 0 skipped; cov line 90.69% / branch 82.55% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 21.2,
       "assignee": "animesh-g",
-      "commits_behind": 1,
-      "is_stale": true,
-      "has_conflict": true,
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
       "week": "W47",
       "iso_week": "2026-W47"
     },
