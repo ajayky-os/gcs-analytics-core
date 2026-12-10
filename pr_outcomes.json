@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:58:01Z",
+  "updated_at": "2026-12-10T13:03:27Z",
   "total_prs_raised": 82,
   "merged_count": 44,
   "open_ready_count": 30,
@@ -1974,7 +1974,7 @@
       "review_count": 4,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.8% lat, -2.2% alloc)",
       "coverage_summary": "2820 tests, 0 skipped",
-      "age_days": 13.3,
+      "age_days": 13.4,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -2179,9 +2179,9 @@
       "coverage_summary": "3338 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.54% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 8.4,
       "assignee": "ajayky-os",
-      "commits_behind": 1,
-      "is_stale": true,
-      "has_conflict": true,
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
     },
