@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T08:27:48Z",
+  "generated_at": "2026-12-10T08:33:24Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.81
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T08:27:48Z",
+    "updated_at": "2026-12-10T08:33:24Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T08:27:39Z",
+    "checked_at": "2026-12-10T08:33:17Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 1
@@ -2511,8 +2511,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 19,
-    "nit": 34,
-    "total": 103
+    "nit": 35,
+    "total": 104
   },
   "critic_distribution": [
     {
@@ -2520,7 +2520,7 @@
       "blocker": 6,
       "major": 4,
       "minor": 2,
-      "nit": 5
+      "nit": 6
     },
     {
       "cat": "Concurrency & Lifecycle",
@@ -5636,6 +5636,14 @@
         "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/prefetch/ParquetFileLayout.java",
         "finding": "The PR context claims that 'Coder removed the redundant checkNotNull and unused import from ParquetFileLayout, and updated ParquetFileLayoutTest' in response to review feedback. However, the worktree diff shows that `checkNotNull(rowGroups, \"rowGroups cannot be null\");` is still present, the import remains, and the test still checks for the exact exception message. The coder hallucinated addressing the review feedback.",
         "source": "critic_history"
+      },
+      {
+        "iter": "20261112-095542-parquet-layout-null-defense",
+        "pr": "#500",
+        "severity": "nit",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/prefetch/ParquetFileLayout.java:65",
+        "finding": "ParquetFileLayout.create relies on an implicit NPE from rowGroups.size() rather than Preconditions.checkNotNull(rowGroups, \"rowGroups cannot be null\"), unlike ParquetColumnChunk and ParquetRowGroup.",
+        "source": "critic_json"
       },
       {
         "iter": "20261104-050123-bidi-read-channel-strategy-bounds-coverage",
