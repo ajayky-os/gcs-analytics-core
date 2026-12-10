@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T05:25:02Z",
+  "checked_at": "2026-12-10T08:27:39Z",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "main_sha": "86458dae946f5785f6b342201332f91bcd730709",
   "onduty": {
@@ -9,7 +9,7 @@
     "primary_email": "singhaniash@google.com",
     "primary_ldap": "singhaniash",
     "github_user": "shrutisinghania",
-    "error": "[Errno 126] Required key not available: '/google/bin/releases/gemini-agents-rotations/rotations_cli'"
+    "error": null
   },
   "robot_push_status": {
     "push_remote": "robot",
@@ -21,8 +21,8 @@
     "robot_ready": true
   },
   "total_open_prs": 23,
-  "actionable_count": 2,
-  "auto_rebased_count": 1,
+  "actionable_count": 1,
+  "auto_rebased_count": 0,
   "auto_merged_count": 0,
   "newly_recorded_rejections": [],
   "prs": [
@@ -49,26 +49,29 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 18.9,
+      "hours_since_update": 21.9,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
       "needs_comment_fix": false,
-      "needs_check_fix": true,
+      "needs_check_fix": false,
       "maintenance_in_progress": false,
-      "action_required": true,
+      "action_required": false,
       "unaddressed_comments": [],
-      "failing_checks": [
+      "failing_checks": [],
+      "transient_checks": [
         {
           "name": "presubmits / compilation",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/e26a7eb3-4cff-4fd7-a480-771bb04ff750",
           "build_id": "e26a7eb3-4cff-4fd7-a480-771bb04ff750",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": true,
+          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         }
-      ],
-      "transient_checks": []
+      ]
     },
     {
       "pr_number": 499,
@@ -93,7 +96,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 20.1,
+      "hours_since_update": 23.1,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -128,14 +131,14 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.4,
+      "hours_since_update": 3.4,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
       "needs_comment_fix": false,
       "needs_check_fix": true,
-      "maintenance_in_progress": true,
-      "action_required": false,
+      "maintenance_in_progress": false,
+      "action_required": true,
       "unaddressed_comments": [],
       "failing_checks": [
         {
@@ -193,7 +196,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/d5966da8-0e96-4cfa-8320-93884f284f1e",
           "build_id": "d5966da8-0e96-4cfa-8320-93884f284f1e",
           "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "log_excerpt": "ch/ParquetFileLayoutTest.java:[34,31] method create in class ParquetFileLayout cannot be applied to given types;\n[ERROR]   required: long,ImmutableList<ParquetRowGroup>,long\n[ERROR]   found: long,<null>\n[ERROR]   reason: actual and formal argument lists differ in length\n[ERROR] \n[ERROR] -> [Help 1]\n[ERROR] \n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\n[ERROR] \n[ERROR] For more information about the errors and possible solutions, please read the following articles:\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException\n[ERROR] \n[ERROR] After correcting the problems, you can resume the build with the command\n[ERROR]   mvn <args> -rf :gcs-analytics-core"
         },
         {
           "name": "presubmits / hermetic-benchmarks",
@@ -201,7 +204,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/418e2ff9-e230-4116-ba0b-07ca81e3c339",
           "build_id": "418e2ff9-e230-4116-ba0b-07ca81e3c339",
           "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "log_excerpt": "ch/ParquetFileLayoutTest.java:[34,31] method create in class ParquetFileLayout cannot be applied to given types;\n[ERROR]   required: long,ImmutableList<ParquetRowGroup>,long\n[ERROR]   found: long,<null>\n[ERROR]   reason: actual and formal argument lists differ in length\n[ERROR] \n[ERROR] -> [Help 1]\n[ERROR] \n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\n[ERROR] \n[ERROR] For more information about the errors and possible solutions, please read the following articles:\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException\n[ERROR] \n[ERROR] After correcting the problems, you can resume the build with the command\n[ERROR]   mvn <args> -rf :gcs-analytics-core"
         },
         {
           "name": "presubmits / integration-tests",
@@ -209,7 +212,7 @@
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/56538975-5825-41cc-bc44-5d4425bab4e6",
           "build_id": "56538975-5825-41cc-bc44-5d4425bab4e6",
           "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "log_excerpt": "ch/ParquetFileLayoutTest.java:[34,31] method create in class ParquetFileLayout cannot be applied to given types;\n[ERROR]   required: long,ImmutableList<ParquetRowGroup>,long\n[ERROR]   found: long,<null>\n[ERROR]   reason: actual and formal argument lists differ in length\n[ERROR] \n[ERROR] -> [Help 1]\n[ERROR] \n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\n[ERROR] \n[ERROR] For more information about the errors and possible solutions, please read the following articles:\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException\n[ERROR] \n[ERROR] After correcting the problems, you can resume the build with the command\n[ERROR]   mvn <args> -rf :gcs-analytics-core"
         }
       ],
       "transient_checks": []
@@ -237,7 +240,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 0.0,
+      "hours_since_update": 3.0,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
@@ -262,19 +265,19 @@
       "iter_id": "20261113-054703-remove-checkerframework-nonnull-annotations",
       "branch": "sil/remove-checkerframework-nonnull-annotations",
       "head_oid": "a7e8729486b4499cbe91b6e3dcbc074b29eeca81",
-      "head_commit_ts": "2026-12-08T09:25:04Z",
+      "head_commit_ts": "2026-12-10T05:24:38Z",
       "main_sha": "86458dae946f5785f6b342201332f91bcd730709",
       "commits_behind_main": 0,
       "mergeable": "MERGEABLE",
-      "merge_state_status": "BEHIND",
+      "merge_state_status": "BLOCKED",
       "review_decision": "PENDING",
       "ready_to_merge": false,
-      "auto_rebased": true,
+      "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 43.1,
+      "hours_since_update": 2.9,
       "has_conflict": false,
-      "is_stale": true,
+      "is_stale": false,
       "needs_rebase": false,
       "needs_comment_fix": false,
       "needs_check_fix": false,
@@ -282,7 +285,19 @@
       "action_required": false,
       "unaddressed_comments": [],
       "failing_checks": [],
-      "transient_checks": []
+      "transient_checks": [
+        {
+          "name": "presubmits / hermetic-benchmarks",
+          "state": "ERROR",
+          "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/2b427e85-225b-438d-b1ce-37a7e0bd45e5",
+          "build_id": "2b427e85-225b-438d-b1ce-37a7e0bd45e5",
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": false,
+          "log_excerpt": ""
+        }
+      ]
     },
     {
       "pr_number": 504,
@@ -307,34 +322,40 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 43.2,
+      "hours_since_update": 46.2,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
       "needs_comment_fix": false,
-      "needs_check_fix": true,
-      "maintenance_in_progress": true,
+      "needs_check_fix": false,
+      "maintenance_in_progress": false,
       "action_required": false,
       "unaddressed_comments": [],
-      "failing_checks": [
+      "failing_checks": [],
+      "transient_checks": [
         {
           "name": "presubmits / compilation",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/2086985c-1d98-4d1a-b565-edd28bfe627e",
           "build_id": "2086985c-1d98-4d1a-b565-edd28bfe627e",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": true,
+          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         },
         {
           "name": "presubmits / integration-tests",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fintegration-test/activity/7da04c2a-0ea5-423b-9b19-607d64acbe9a",
           "build_id": "7da04c2a-0ea5-423b-9b19-607d64acbe9a",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": true,
+          "log_excerpt": "wget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         }
-      ],
-      "transient_checks": []
+      ]
     },
     {
       "pr_number": 505,
@@ -359,34 +380,40 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 40.8,
+      "hours_since_update": 43.8,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
       "needs_comment_fix": false,
-      "needs_check_fix": true,
+      "needs_check_fix": false,
       "maintenance_in_progress": false,
-      "action_required": true,
+      "action_required": false,
       "unaddressed_comments": [],
-      "failing_checks": [
+      "failing_checks": [],
+      "transient_checks": [
         {
           "name": "presubmits / compilation",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fcompilation/activity/ec3b1251-83d5-4d8f-b73d-5467d213d766",
           "build_id": "ec3b1251-83d5-4d8f-b73d-5467d213d766",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": true,
+          "log_excerpt": "Building all modules and packaging JARs to catch compilation issues...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         },
         {
           "name": "presubmits / hermetic-benchmarks",
           "state": "FAILURE",
           "url": "http://fusion2/ci/kokoro/prod%3Agcs-analytics-core%2Fpresubmits%2Fmicrobenchmarks/activity/66993a21-607d-4773-a0a7-b725f12affbb",
           "build_id": "66993a21-607d-4773-a0a7-b725f12affbb",
-          "classification": "CODE_FAILURE",
-          "log_excerpt": ""
+          "classification": "TRANSIENT_INFRA",
+          "rebuilt_as": null,
+          "already_rebuilt": false,
+          "rebuild_cap_reached": true,
+          "log_excerpt": "hing latest main baseline results from gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json...\nCopying gs://gcs-analytics-core-microbenchmark-bucket/latest/master_results.json to file:///b/f/w/src/results/master_results.json\n  \n.\nRunning hermetic benchmarks on PR (#505, commit 0d678bf0b0f01c9f98c610436696a889ed85276c)...\nBuilding the JMH benchmark JAR...\nwget: Failed to fetch https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip"
         }
-      ],
-      "transient_checks": []
+      ]
     },
     {
       "pr_number": 507,
@@ -411,7 +438,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 40.8,
+      "hours_since_update": 43.8,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -446,7 +473,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 40.7,
+      "hours_since_update": 43.7,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -481,7 +508,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 40.5,
+      "hours_since_update": 43.5,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -516,7 +543,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 40.4,
+      "hours_since_update": 43.4,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -551,7 +578,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.4,
+      "hours_since_update": 64.4,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -586,7 +613,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 158.8,
+      "hours_since_update": 161.8,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -621,7 +648,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.4,
+      "hours_since_update": 64.4,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -656,7 +683,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 67.0,
+      "hours_since_update": 70.0,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -691,7 +718,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.3,
+      "hours_since_update": 64.3,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -726,7 +753,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.2,
+      "hours_since_update": 64.2,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -761,7 +788,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.1,
+      "hours_since_update": 64.1,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -796,7 +823,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.0,
+      "hours_since_update": 64.0,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -831,7 +858,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 61.0,
+      "hours_since_update": 64.0,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -866,7 +893,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 144.8,
+      "hours_since_update": 147.8,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -901,7 +928,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 140.3,
+      "hours_since_update": 143.3,
       "has_conflict": false,
       "is_stale": true,
       "needs_rebase": true,
@@ -936,7 +963,7 @@
       "auto_rebased": false,
       "auto_merged": false,
       "merge_error": null,
-      "hours_since_update": 20.4,
+      "hours_since_update": 23.4,
       "has_conflict": false,
       "is_stale": false,
       "needs_rebase": false,
