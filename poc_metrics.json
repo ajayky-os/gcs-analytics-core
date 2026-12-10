@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T13:11:35Z",
+  "generated_at": "2026-12-10T13:15:27Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 7.94
+    "total_gate_cpu_hours": 8.14
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T13:11:35Z",
+    "updated_at": "2026-12-10T13:15:27Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -2194,7 +2194,7 @@
         "commit_count": 1,
         "comment_count": 3,
         "review_count": 2,
-        "perf_summary": "4/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=65536,strategy=SEQUENTIAL}` -9.9% lat, +1.5% alloc)",
+        "perf_summary": "12/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -45.4% lat, -0.0% alloc)",
         "coverage_summary": "3338 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.54% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 8.4,
         "assignee": "ajayky-os",
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T13:11:25Z",
+    "checked_at": "2026-12-10T13:15:18Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 26,
     "actionable_count": 0
@@ -4710,7 +4710,7 @@
       "commit_count": 1,
       "comment_count": 3,
       "review_count": 2,
-      "perf_summary": "4/45 IMPROVED (top: `ReadStrategyBenchmark.seekAndRead{forwardGapBytes=65536,strategy=SEQUENTIAL}` -9.9% lat, +1.5% alloc)",
+      "perf_summary": "12/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -45.4% lat, -0.0% alloc)",
       "coverage_summary": "3338 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.54% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 8.4,
       "assignee": "ajayky-os",
@@ -5187,7 +5187,7 @@
         "severity": "nit",
         "category": "commit-message:1",
         "finding": "The commit message footer still cites '(25 tests passed)' for GcsFileSystemOptionsTest from before the rebase onto d2d41cf25, which added 6 prefetch tests to that class.",
-        "source": "critic_json"
+        "source": "critic_history"
       },
       {
         "iter": "20261201-095020-validate-token-server-uri-in-gcs-auth-options-builder",
