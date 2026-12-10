@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T09:27:52Z",
+  "generated_at": "2026-12-10T09:30:11Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 8.28
+    "total_gate_cpu_hours": 8.04
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T09:27:52Z",
+    "updated_at": "2026-12-10T09:30:11Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -2108,7 +2108,7 @@
         "comment_count": 3,
         "review_count": 2,
         "perf_summary": "3/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.4% lat, -0.0% alloc)",
-        "coverage_summary": "2882 tests, 0 skipped; cov line 89.88% -> 89.88% (+0.01), branch 80.84% -> 80.89% (+0.06); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3288 tests, 0 skipped",
         "age_days": 9.2,
         "assignee": "dheerajsngh",
         "commits_behind": 4,
@@ -2256,8 +2256,8 @@
         "coverage_summary": "3294 tests, 0 skipped",
         "age_days": 7.9,
         "assignee": "ajayky-os",
-        "commits_behind": 4,
-        "is_stale": true,
+        "commits_behind": 0,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T09:27:45Z",
+    "checked_at": "2026-12-10T09:30:03Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4624,7 +4624,7 @@
       "comment_count": 3,
       "review_count": 2,
       "perf_summary": "3/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.4% lat, -0.0% alloc)",
-      "coverage_summary": "2882 tests, 0 skipped; cov line 89.88% -> 89.88% (+0.01), branch 80.84% -> 80.89% (+0.06); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3288 tests, 0 skipped",
       "age_days": 9.2,
       "assignee": "dheerajsngh",
       "commits_behind": 4,
@@ -4772,8 +4772,8 @@
       "coverage_summary": "3294 tests, 0 skipped",
       "age_days": 7.9,
       "assignee": "ajayky-os",
-      "commits_behind": 4,
-      "is_stale": true,
+      "commits_behind": 0,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
