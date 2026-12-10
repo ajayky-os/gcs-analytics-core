@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T09:22:43Z",
+  "generated_at": "2026-12-10T09:23:58Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 8.37
+    "total_gate_cpu_hours": 8.41
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T09:22:43Z",
+    "updated_at": "2026-12-10T09:23:58Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -1761,7 +1761,7 @@
         "review_count": 3,
         "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
         "coverage_summary": "3293 tests, 0 skipped",
-        "age_days": 21.9,
+        "age_days": 22.0,
         "assignee": "animesh-g",
         "commits_behind": 0,
         "is_stale": false,
@@ -4277,7 +4277,7 @@
       "review_count": 3,
       "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
       "coverage_summary": "3293 tests, 0 skipped",
-      "age_days": 21.9,
+      "age_days": 22.0,
       "assignee": "animesh-g",
       "commits_behind": 0,
       "is_stale": false,
