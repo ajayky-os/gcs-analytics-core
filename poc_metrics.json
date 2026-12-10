@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T08:47:36Z",
+  "generated_at": "2026-12-10T08:50:10Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 9.81
+    "total_gate_cpu_hours": 9.75
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-10T08:47:36Z",
+    "updated_at": "2026-12-10T08:50:10Z",
     "total_prs_raised": 82,
     "merged_count": 44,
     "open_ready_count": 30,
@@ -746,7 +746,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1539 tests, 0 skipped",
-        "age_days": 38.9,
+        "age_days": 39.0,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1705,8 +1705,8 @@
         "coverage_summary": "3283 tests, 0 skipped",
         "age_days": 26.9,
         "assignee": "prudhvimaharishi",
-        "commits_behind": 3,
-        "is_stale": true,
+        "commits_behind": 0,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -2369,7 +2369,7 @@
         "comment_count": 3,
         "review_count": 2,
         "perf_summary": "7/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.7% lat, -0.0% alloc)",
-        "coverage_summary": "2881 tests, 0 skipped; cov line 89.88% -> 89.88% (+0.01), branch 80.84% -> 80.84% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3287 tests, 0 skipped",
         "age_days": 6.1,
         "assignee": "ajayky-os",
         "commits_behind": 4,
@@ -2410,7 +2410,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-10T08:47:29Z",
+    "checked_at": "2026-12-10T08:50:02Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -3262,7 +3262,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 38.9,
+      "age_days": 39.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4221,8 +4221,8 @@
       "coverage_summary": "3283 tests, 0 skipped",
       "age_days": 26.9,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 3,
-      "is_stale": true,
+      "commits_behind": 0,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -4885,7 +4885,7 @@
       "comment_count": 3,
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.7% lat, -0.0% alloc)",
-      "coverage_summary": "2881 tests, 0 skipped; cov line 89.88% -> 89.88% (+0.01), branch 80.84% -> 80.84% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3287 tests, 0 skipped",
       "age_days": 6.1,
       "assignee": "ajayky-os",
       "commits_behind": 4,
