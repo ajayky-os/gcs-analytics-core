@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T12:12:18Z",
+  "generated_at": "2026-12-11T12:14:40Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -10,24 +10,24 @@
     "error_or_quota_halted_iterations": 18,
     "substantive_iterations": 114,
     "unique_upstream_prs": 84,
-    "merged_upstream_prs": 48,
-    "open_vetted_draft_prs": 27,
+    "merged_upstream_prs": 49,
+    "open_vetted_draft_prs": 26,
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 104.14,
     "total_gate_cpu_hours": 8.04
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-11T12:12:18Z",
+    "updated_at": "2026-12-11T12:14:40Z",
     "total_prs_raised": 84,
-    "merged_count": 48,
-    "open_ready_count": 27,
+    "merged_count": 49,
+    "open_ready_count": 26,
     "open_draft_count": 0,
     "closed_unmerged_count": 9,
-    "acceptance_rate_closed_prs": 0.842,
-    "overall_merge_rate_to_date": 0.571,
+    "acceptance_rate_closed_prs": 0.845,
+    "overall_merge_rate_to_date": 0.583,
     "median_hours_to_merge": 27.45,
-    "p90_hours_to_merge": 144.56,
+    "p90_hours_to_merge": 199.97,
     "prs": [
       {
         "pr_number": 407,
@@ -2266,7 +2266,7 @@
         "pr_number": 541,
         "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/541",
         "title": "fix(common): report underflow and validate nulls in safeParseInteger",
-        "state": "OPEN_READY",
+        "state": "MERGED",
         "change_type": "fix",
         "task_class": "correctness_fix",
         "loc": 146,
@@ -2274,9 +2274,9 @@
         "deletions": 12,
         "iter": "20261203-034559-safe-parse-integer-underflow-message",
         "created_at": "2026-12-03T04:15:53Z",
-        "merged_at": null,
-        "closed_at": null,
-        "hours_to_merge": null,
+        "merged_at": "2026-12-11T12:13:50Z",
+        "closed_at": "2026-12-11T12:13:50Z",
+        "hours_to_merge": 199.97,
         "review_decision": "APPROVED",
         "commit_count": 1,
         "comment_count": 3,
@@ -2370,7 +2370,7 @@
         "review_count": 3,
         "perf_summary": "7/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.7% lat, -0.0% alloc)",
         "coverage_summary": "3375 tests, 0 skipped",
-        "age_days": 7.2,
+        "age_days": 7.3,
         "assignee": "ajayky-os",
         "commits_behind": 0,
         "is_stale": false,
@@ -2468,10 +2468,10 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-11T12:12:08Z",
+    "checked_at": "2026-12-11T12:14:31Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 25,
-    "actionable_count": 4
+    "actionable_count": 3
   },
   "bugs_summary": {
     "component_id": null,
@@ -2550,8 +2550,8 @@
       "iso_week": "2026-W49",
       "wk": "W49",
       "raised": 11,
-      "merged": 3,
-      "open": 7,
+      "merged": 4,
+      "open": 6,
       "closed": 1,
       "halts": 5
     },
@@ -4840,7 +4840,7 @@
       "pr_number": 541,
       "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/541",
       "title": "fix(common): report underflow and validate nulls in safeParseInteger",
-      "state": "OPEN_READY",
+      "state": "MERGED",
       "change_type": "fix",
       "task_class": "correctness_fix",
       "loc": 146,
@@ -4848,9 +4848,9 @@
       "deletions": 12,
       "iter": "20261203-034559-safe-parse-integer-underflow-message",
       "created_at": "2026-12-03T04:15:53Z",
-      "merged_at": null,
-      "closed_at": null,
-      "hours_to_merge": null,
+      "merged_at": "2026-12-11T12:13:50Z",
+      "closed_at": "2026-12-11T12:13:50Z",
+      "hours_to_merge": 199.97,
       "review_decision": "APPROVED",
       "commit_count": 1,
       "comment_count": 3,
@@ -4944,7 +4944,7 @@
       "review_count": 3,
       "perf_summary": "7/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.7% lat, -0.0% alloc)",
       "coverage_summary": "3375 tests, 0 skipped",
-      "age_days": 7.2,
+      "age_days": 7.3,
       "assignee": "ajayky-os",
       "commits_behind": 0,
       "is_stale": false,
@@ -6072,33 +6072,33 @@
     "human_touch_hours_all_iters": 3.8,
     "human_touch_source": "pilot_reconstructed_all_iters (3.8h)",
     "headline_realized_merged_only": {
-      "merged_pr_count": 48,
+      "merged_pr_count": 49,
       "weights": {
         "w_merged": 1.0,
         "w_draft": 0.0,
         "w_rejected_or_smoke": 0.0
       },
-      "gross_counterfactual_hours_p25": 223.98,
-      "gross_counterfactual_hours_p50": 328.41,
-      "net_saved_hours_p25": 220.18,
-      "net_saved_hours_p50": 324.61,
-      "net_saved_swe_days_p25": 27.52,
-      "net_saved_swe_days_p50": 40.58
+      "gross_counterfactual_hours_p25": 227.98,
+      "gross_counterfactual_hours_p50": 334.41,
+      "net_saved_hours_p25": 224.18,
+      "net_saved_hours_p50": 330.61,
+      "net_saved_swe_days_p25": 28.02,
+      "net_saved_swe_days_p50": 41.33
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 27,
-      "raw_counterfactual_hours_p25": 118.01,
-      "raw_counterfactual_hours_p50": 174.69,
+      "open_draft_pr_count": 26,
+      "raw_counterfactual_hours_p25": 114.01,
+      "raw_counterfactual_hours_p50": 168.69,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.571,
-      "risk_adjusted_hours_p25": 91.85,
-      "risk_adjusted_hours_p50": 136.28
+      "empirical_promoted_merge_rate": 0.583,
+      "risk_adjusted_hours_p25": 89.05,
+      "risk_adjusted_hours_p50": 132.08
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 312.03,
-      "net_saved_hours_p50": 460.89,
-      "net_saved_swe_days_p25": 39.0,
-      "net_saved_swe_days_p50": 57.61
+      "net_saved_hours_p25": 313.23,
+      "net_saved_hours_p50": 462.69,
+      "net_saved_swe_days_p25": 39.15,
+      "net_saved_swe_days_p50": 57.84
     }
   }
 }
