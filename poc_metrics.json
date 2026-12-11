@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T13:28:42Z",
+  "generated_at": "2026-12-11T13:40:18Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.14
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-11T13:28:42Z",
+    "updated_at": "2026-12-11T13:40:18Z",
     "total_prs_raised": 84,
     "merged_count": 50,
     "open_ready_count": 25,
@@ -339,12 +339,12 @@
         "comment_count": 3,
         "review_count": 8,
         "perf_summary": "1/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=4096}` -3.1% lat, -0.0% alloc)",
-        "coverage_summary": "1664 tests, 0 skipped; cov line 86.96% / branch 73.26% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3398 tests, 0 skipped; cov line 90.82% / branch 82.80% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 44.2,
         "assignee": "ajayky-os",
-        "commits_behind": 13,
-        "is_stale": true,
-        "has_conflict": true,
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
         "week": "W44",
         "iso_week": "2026-W44"
       },
@@ -746,7 +746,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1539 tests, 0 skipped",
-        "age_days": 40.1,
+        "age_days": 40.2,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -891,7 +891,7 @@
         "review_count": 9,
         "perf_summary": "\u2014",
         "coverage_summary": "1658 tests, 0 skipped",
-        "age_days": 37.3,
+        "age_days": 37.4,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1181,7 +1181,7 @@
         "review_count": 7,
         "perf_summary": "38/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -61.9% lat, -0.1% alloc)",
         "coverage_summary": "1930 tests, 0 skipped; cov line 87.21% / branch 74.36% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 34.1,
+        "age_days": 34.2,
         "assignee": "shrutisinghania",
         "commits_behind": 4,
         "is_stale": false,
@@ -1532,7 +1532,7 @@
         "age_days": 30.1,
         "assignee": "prudhvimaharishi",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -2468,7 +2468,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-11T13:27:26Z",
+    "checked_at": "2026-12-11T13:40:10Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 25,
     "actionable_count": 2
@@ -2568,16 +2568,16 @@
   "critic_by_severity": {
     "blocker": 31,
     "major": 19,
-    "minor": 20,
-    "nit": 40,
-    "total": 110
+    "minor": 21,
+    "nit": 41,
+    "total": 112
   },
   "critic_distribution": [
     {
       "cat": "Correctness & Null/Error",
       "blocker": 6,
       "major": 4,
-      "minor": 2,
+      "minor": 3,
       "nit": 6
     },
     {
@@ -2592,7 +2592,7 @@
       "blocker": 10,
       "major": 6,
       "minor": 8,
-      "nit": 14
+      "nit": 15
     },
     {
       "cat": "Tests / Coverage / Git",
@@ -2913,12 +2913,12 @@
       "comment_count": 3,
       "review_count": 8,
       "perf_summary": "1/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=4096}` -3.1% lat, -0.0% alloc)",
-      "coverage_summary": "1664 tests, 0 skipped; cov line 86.96% / branch 73.26% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3398 tests, 0 skipped; cov line 90.82% / branch 82.80% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 44.2,
       "assignee": "ajayky-os",
-      "commits_behind": 13,
-      "is_stale": true,
-      "has_conflict": true,
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
       "week": "W44",
       "iso_week": "2026-W44"
     },
@@ -3320,7 +3320,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 40.1,
+      "age_days": 40.2,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -3465,7 +3465,7 @@
       "review_count": 9,
       "perf_summary": "\u2014",
       "coverage_summary": "1658 tests, 0 skipped",
-      "age_days": 37.3,
+      "age_days": 37.4,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -3755,7 +3755,7 @@
       "review_count": 7,
       "perf_summary": "38/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -61.9% lat, -0.1% alloc)",
       "coverage_summary": "1930 tests, 0 skipped; cov line 87.21% / branch 74.36% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 34.1,
+      "age_days": 34.2,
       "assignee": "shrutisinghania",
       "commits_behind": 4,
       "is_stale": false,
@@ -4106,7 +4106,7 @@
       "age_days": 30.1,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -5250,6 +5250,70 @@
         "source": "pilot_backfill"
       },
       {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "minor",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:238",
+        "finding": "Catching `Throwable` swallows fatal JVM errors like `OutOfMemoryError` or `ThreadDeath`. While completing the future exceptionally is safe, masking such errors can leave the system in an unstable state.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "nit",
+        "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizerTest.java:792",
+        "finding": "Test relies on Mockito's default behavior of returning `Optional.empty()` for unstubbed methods returning `Optional`. This can be fragile across Mockito versions.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "blocker",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:36",
+        "finding": "Unresolved Git merge conflict markers (`<<<<<<< HEAD`, `=======`, `>>>>>>>`) are present in the imports section. This will break a clean build.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "blocker",
+        "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizerTest.java:52",
+        "finding": "Unresolved Git merge conflict markers are present in the imports section.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "minor",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java",
+        "finding": "The enhanced for-loop over `ranges` (a `List`) allocates an `Iterator` object on every invocation. Since the hypothesis explicitly aims to 'keep the common data-page path allocation-free', this loop should be an indexed loop `for (int i = 0; i < ranges.size(); i++)` to completely avoid object allocation on the data-page path.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "nit",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:153",
+        "finding": "The enhanced for-loop `for (GcsObjectRange range : ranges)` iterates over a List, which allocates an Iterator object. While often scalar-replaced by the JIT, the style guide discourages allocations in inner loops. An indexed loop `for (int i = 0; i < ranges.size(); i++)` would guarantee zero allocations for the data-page hot path.",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "minor",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:182",
+        "finding": "If `ranges` contains a `null` element after a valid footer-window range (e.g. `[tailRange, null]`), `anyInFooterWindow` short-circuits on `tailRange`, `tailRange` is completed in the main loop, and `bufferCovers(null)` then throws `NullPointerException` after partial completion and without recording the hit metric. Consistent with `SmallObjectOptimizer.readVectored` on `main`, so not a regression.",
+        "source": "critic_json"
+      },
+      {
+        "iter": "20261019-121048-footer-vectored-tail-v2",
+        "pr": "#430",
+        "severity": "nit",
+        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:173",
+        "finding": "When `adoptCachedFooterIfPresent()` adopts a cached footer shorter than `prefetchSize` and zero ranges in that call are covered (`hits == 0`), the next `readVectored` call that hits the adopted buffer sees `localFooterBuffer != null` and records `FOOTER_PREFETCH_HIT` rather than `FOOTER_CACHE_HIT`. Metrics are still never double-counted.",
+        "source": "critic_json"
+      },
+      {
         "iter": "20261029-035829-readfully-random-access-pattern",
         "pr": "#439",
         "severity": "major",
@@ -5992,54 +6056,6 @@
         "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/GcsBidiWriteChannelTest.java:315",
         "finding": "The project style guide mandates always using try-with-resources for AutoCloseable types (like GcsBidiWriteChannel), even when explicitly testing the close() method. Using try-with-resources guarantees cleanup if the constructor or assertions fail prematurely.",
         "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "minor",
-        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:238",
-        "finding": "Catching `Throwable` swallows fatal JVM errors like `OutOfMemoryError` or `ThreadDeath`. While completing the future exceptionally is safe, masking such errors can leave the system in an unstable state.",
-        "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "nit",
-        "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizerTest.java:792",
-        "finding": "Test relies on Mockito's default behavior of returning `Optional.empty()` for unstubbed methods returning `Optional`. This can be fragile across Mockito versions.",
-        "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "blocker",
-        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:36",
-        "finding": "Unresolved Git merge conflict markers (`<<<<<<< HEAD`, `=======`, `>>>>>>>`) are present in the imports section. This will break a clean build.",
-        "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "blocker",
-        "category": "core/src/test/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizerTest.java:52",
-        "finding": "Unresolved Git merge conflict markers are present in the imports section.",
-        "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "minor",
-        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java",
-        "finding": "The enhanced for-loop over `ranges` (a `List`) allocates an `Iterator` object on every invocation. Since the hypothesis explicitly aims to 'keep the common data-page path allocation-free', this loop should be an indexed loop `for (int i = 0; i < ranges.size(); i++)` to completely avoid object allocation on the data-page path.",
-        "source": "critic_history"
-      },
-      {
-        "iter": "20261019-121048-footer-vectored-tail-v2",
-        "pr": "#430",
-        "severity": "nit",
-        "category": "core/src/main/java/com/google/cloud/gcs/analyticscore/core/optimizer/GcsFooterOptimizer.java:153",
-        "finding": "The enhanced for-loop `for (GcsObjectRange range : ranges)` iterates over a List, which allocates an Iterator object. While often scalar-replaced by the JIT, the style guide discourages allocations in inner loops. An indexed loop `for (int i = 0; i < ranges.size(); i++)` would guarantee zero allocations for the data-page hot path.",
-        "source": "critic_json"
       },
       {
         "iter": "20261027-095436-cache-metadata-extractor-reflection",
