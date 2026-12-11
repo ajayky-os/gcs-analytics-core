@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T03:54:59Z",
+  "generated_at": "2026-12-11T03:56:19Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 113,
+    "total_iterations_logged": 114,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 17,
-    "substantive_iterations": 111,
-    "unique_upstream_prs": 82,
+    "substantive_iterations": 112,
+    "unique_upstream_prs": 83,
     "merged_upstream_prs": 44,
-    "open_vetted_draft_prs": 30,
+    "open_vetted_draft_prs": 31,
     "closed_unmerged_prs": 8,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 102.09,
-    "total_gate_cpu_hours": 7.94
+    "total_agent_wall_hours": 102.29,
+    "total_gate_cpu_hours": 8.08
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-11T03:54:59Z",
-    "total_prs_raised": 82,
+    "updated_at": "2026-12-11T03:56:19Z",
+    "total_prs_raised": 83,
     "merged_count": 44,
-    "open_ready_count": 30,
+    "open_ready_count": 31,
     "open_draft_count": 0,
     "closed_unmerged_count": 8,
     "acceptance_rate_closed_prs": 0.846,
-    "overall_merge_rate_to_date": 0.537,
+    "overall_merge_rate_to_date": 0.53,
     "median_hours_to_merge": 24.59,
     "p90_hours_to_merge": 126.38,
     "prs": [
@@ -2406,6 +2406,35 @@
         "has_conflict": false,
         "week": "W49",
         "iso_week": "2026-W49"
+      },
+      {
+        "pr_number": 556,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/556",
+        "title": "fix(client): reject null options and prefix in GcsPrefetchOptions",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 29,
+        "additions": 28,
+        "deletions": 1,
+        "iter": "20261211-034343-gcs-prefetch-options-null-validation",
+        "created_at": "2026-12-11T03:55:34Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -14.1% lat, +0.0% alloc)",
+        "coverage_summary": "3330 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.53% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W50",
+        "iso_week": "2026-W50"
       }
     ]
   },
@@ -2500,9 +2529,9 @@
     {
       "iso_week": "2026-W50",
       "wk": "W50",
-      "raised": 0,
+      "raised": 1,
       "merged": 0,
-      "open": 0,
+      "open": 1,
       "closed": 0,
       "halts": 11
     }
@@ -4922,6 +4951,35 @@
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
+    },
+    {
+      "pr_number": 556,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/556",
+      "title": "fix(client): reject null options and prefix in GcsPrefetchOptions",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 29,
+      "additions": 28,
+      "deletions": 1,
+      "iter": "20261211-034343-gcs-prefetch-options-null-validation",
+      "created_at": "2026-12-11T03:55:34Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -14.1% lat, +0.0% alloc)",
+      "coverage_summary": "3330 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.53% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W50",
+      "iso_week": "2026-W50"
     }
   ],
   "perf_and_bug_ledger": {
@@ -5962,19 +6020,19 @@
       "net_saved_swe_days_p50": 37.58
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 30,
-      "raw_counterfactual_hours_p25": 129.34,
-      "raw_counterfactual_hours_p50": 192.02,
+      "open_draft_pr_count": 31,
+      "raw_counterfactual_hours_p25": 133.34,
+      "raw_counterfactual_hours_p50": 198.02,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.537,
-      "risk_adjusted_hours_p25": 99.78,
-      "risk_adjusted_hours_p50": 148.41
+      "empirical_promoted_merge_rate": 0.53,
+      "risk_adjusted_hours_p25": 102.58,
+      "risk_adjusted_hours_p50": 152.61
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 303.96,
-      "net_saved_hours_p50": 449.02,
-      "net_saved_swe_days_p25": 38.0,
-      "net_saved_swe_days_p50": 56.13
+      "net_saved_hours_p25": 306.76,
+      "net_saved_hours_p50": 453.22,
+      "net_saved_swe_days_p25": 38.34,
+      "net_saved_swe_days_p50": 56.65
     }
   }
 }

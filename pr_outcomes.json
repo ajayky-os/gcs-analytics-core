@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T03:54:59Z",
-  "total_prs_raised": 82,
+  "updated_at": "2026-12-11T03:56:19Z",
+  "total_prs_raised": 83,
   "merged_count": 44,
-  "open_ready_count": 30,
+  "open_ready_count": 31,
   "open_draft_count": 0,
   "closed_unmerged_count": 8,
   "acceptance_rate_closed_prs": 0.846,
-  "overall_merge_rate_to_date": 0.537,
+  "overall_merge_rate_to_date": 0.53,
   "median_hours_to_merge": 24.59,
   "p90_hours_to_merge": 126.38,
   "prs": [
@@ -2387,6 +2387,35 @@
       "has_conflict": false,
       "week": "W49",
       "iso_week": "2026-W49"
+    },
+    {
+      "pr_number": 556,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/556",
+      "title": "fix(client): reject null options and prefix in GcsPrefetchOptions",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 29,
+      "additions": 28,
+      "deletions": 1,
+      "iter": "20261211-034343-gcs-prefetch-options-null-validation",
+      "created_at": "2026-12-11T03:55:34Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -14.1% lat, +0.0% alloc)",
+      "coverage_summary": "3330 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.53% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W50",
+      "iso_week": "2026-W50"
     }
   ]
 }
