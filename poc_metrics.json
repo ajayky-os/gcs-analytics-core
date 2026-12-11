@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T10:12:39Z",
+  "generated_at": "2026-12-11T10:19:05Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 115,
+    "total_iterations_logged": 116,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 18,
-    "substantive_iterations": 113,
-    "unique_upstream_prs": 83,
+    "substantive_iterations": 114,
+    "unique_upstream_prs": 84,
     "merged_upstream_prs": 47,
-    "open_vetted_draft_prs": 27,
+    "open_vetted_draft_prs": 28,
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 104.03,
-    "total_gate_cpu_hours": 8.02
+    "total_agent_wall_hours": 104.14,
+    "total_gate_cpu_hours": 8.04
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-11T10:12:39Z",
-    "total_prs_raised": 83,
+    "updated_at": "2026-12-11T10:19:05Z",
+    "total_prs_raised": 84,
     "merged_count": 47,
-    "open_ready_count": 27,
+    "open_ready_count": 28,
     "open_draft_count": 0,
     "closed_unmerged_count": 9,
     "acceptance_rate_closed_prs": 0.839,
-    "overall_merge_rate_to_date": 0.566,
+    "overall_merge_rate_to_date": 0.56,
     "median_hours_to_merge": 24.59,
     "p90_hours_to_merge": 138.61,
     "prs": [
@@ -1645,7 +1645,7 @@
         "review_count": 1,
         "perf_summary": "11/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=256}` -12.6% lat, -0.0% alloc)",
         "coverage_summary": "1885 tests, 0 skipped; cov line 87.10% -> 87.11% (+0.01), branch 74.23% -> 74.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 28.2,
+        "age_days": 28.3,
         "assignee": "prudhvimaharishi",
         "commits_behind": 4,
         "is_stale": false,
@@ -2282,8 +2282,8 @@
         "comment_count": 3,
         "review_count": 3,
         "perf_summary": "8/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=256}` -7.3% lat, -0.0% alloc)",
-        "coverage_summary": "3365 tests, 0 skipped",
-        "age_days": 8.2,
+        "coverage_summary": "3372 tests, 0 skipped",
+        "age_days": 8.3,
         "assignee": "ajayky-os",
         "commits_behind": 1,
         "is_stale": false,
@@ -2341,7 +2341,7 @@
         "review_count": 3,
         "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -10.0% lat, +0.0% alloc)",
         "coverage_summary": "3358 tests, 0 skipped",
-        "age_days": 7.2,
+        "age_days": 7.3,
         "assignee": "ajayky-os",
         "commits_behind": 1,
         "is_stale": false,
@@ -2435,14 +2435,43 @@
         "has_conflict": false,
         "week": "W50",
         "iso_week": "2026-W50"
+      },
+      {
+        "pr_number": 557,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/557",
+        "title": "test(client): cover DeleteFailureCollector and DeleteUtil edge cases",
+        "state": "OPEN_READY",
+        "change_type": "test",
+        "task_class": "benchmark_or_test_infra",
+        "loc": 79,
+        "additions": 79,
+        "deletions": 0,
+        "iter": "20261211-101204-delete-util-failure-collector-coverage",
+        "created_at": "2026-12-11T10:18:30Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "\u2014",
+        "coverage_summary": "3365 tests, 0 skipped; cov line 90.72% -> 90.72% (+0.00), branch 82.57% -> 82.71% (+0.14); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W50",
+        "iso_week": "2026-W50"
       }
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-11T10:12:29Z",
+    "checked_at": "2026-12-11T10:16:05Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 25,
-    "actionable_count": 5
+    "actionable_count": 12
   },
   "bugs_summary": {
     "component_id": null,
@@ -2529,9 +2558,9 @@
     {
       "iso_week": "2026-W50",
       "wk": "W50",
-      "raised": 1,
+      "raised": 2,
       "merged": 1,
-      "open": 0,
+      "open": 1,
       "closed": 0,
       "halts": 12
     }
@@ -2540,8 +2569,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 20,
-    "nit": 38,
-    "total": 108
+    "nit": 39,
+    "total": 109
   },
   "critic_distribution": [
     {
@@ -2570,7 +2599,7 @@
       "blocker": 9,
       "major": 4,
       "minor": 3,
-      "nit": 10
+      "nit": 11
     }
   ],
   "deliverables": [
@@ -4190,7 +4219,7 @@
       "review_count": 1,
       "perf_summary": "11/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=256}` -12.6% lat, -0.0% alloc)",
       "coverage_summary": "1885 tests, 0 skipped; cov line 87.10% -> 87.11% (+0.01), branch 74.23% -> 74.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 28.2,
+      "age_days": 28.3,
       "assignee": "prudhvimaharishi",
       "commits_behind": 4,
       "is_stale": false,
@@ -4827,8 +4856,8 @@
       "comment_count": 3,
       "review_count": 3,
       "perf_summary": "8/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=256}` -7.3% lat, -0.0% alloc)",
-      "coverage_summary": "3365 tests, 0 skipped",
-      "age_days": 8.2,
+      "coverage_summary": "3372 tests, 0 skipped",
+      "age_days": 8.3,
       "assignee": "ajayky-os",
       "commits_behind": 1,
       "is_stale": false,
@@ -4886,7 +4915,7 @@
       "review_count": 3,
       "perf_summary": "8/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -10.0% lat, +0.0% alloc)",
       "coverage_summary": "3358 tests, 0 skipped",
-      "age_days": 7.2,
+      "age_days": 7.3,
       "assignee": "ajayky-os",
       "commits_behind": 1,
       "is_stale": false,
@@ -4974,6 +5003,35 @@
       "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=1048576}` -14.1% lat, +0.0% alloc)",
       "coverage_summary": "3330 tests, 0 skipped; cov line 90.67% -> 90.67% (+0.00), branch 82.50% -> 82.53% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 0.3,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W50",
+      "iso_week": "2026-W50"
+    },
+    {
+      "pr_number": 557,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/557",
+      "title": "test(client): cover DeleteFailureCollector and DeleteUtil edge cases",
+      "state": "OPEN_READY",
+      "change_type": "test",
+      "task_class": "benchmark_or_test_infra",
+      "loc": 79,
+      "additions": 79,
+      "deletions": 0,
+      "iter": "20261211-101204-delete-util-failure-collector-coverage",
+      "created_at": "2026-12-11T10:18:30Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "\u2014",
+      "coverage_summary": "3365 tests, 0 skipped; cov line 90.72% -> 90.72% (+0.00), branch 82.57% -> 82.71% (+0.14); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -5190,6 +5248,14 @@
         "category": "benchmark_validity",
         "finding": "Empty OperationListener callbacks allowed C2 JIT scalar replacement of MetricKey and singletonMap; consuming into a volatile sink corrected recordMetric from 3.0 ns/op to 11.7 ns/op.",
         "source": "pilot_backfill"
+      },
+      {
+        "iter": "20261211-101204-delete-util-failure-collector-coverage",
+        "pr": "#557",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/DeleteUtilTest.java:1",
+        "finding": "Commit 911244314 has only a subject line without a commit body explaining the motivation (why these 5 edge-case branches matter); .gemini/styleguide.md recommends explaining the 'why' in commit messages.",
+        "source": "critic_json"
       },
       {
         "iter": "20261203-054723-lazy-executor-service-null-timeunit-guard",
@@ -6020,19 +6086,19 @@
       "net_saved_swe_days_p50": 39.83
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 27,
-      "raw_counterfactual_hours_p25": 117.34,
-      "raw_counterfactual_hours_p50": 174.02,
+      "open_draft_pr_count": 28,
+      "raw_counterfactual_hours_p25": 122.01,
+      "raw_counterfactual_hours_p50": 180.69,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.566,
-      "risk_adjusted_hours_p25": 91.38,
-      "risk_adjusted_hours_p50": 135.81
+      "empirical_promoted_merge_rate": 0.56,
+      "risk_adjusted_hours_p25": 94.65,
+      "risk_adjusted_hours_p50": 140.48
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 307.56,
-      "net_saved_hours_p50": 454.42,
-      "net_saved_swe_days_p25": 38.45,
-      "net_saved_swe_days_p50": 56.8
+      "net_saved_hours_p25": 310.83,
+      "net_saved_hours_p50": 459.09,
+      "net_saved_swe_days_p25": 38.85,
+      "net_saved_swe_days_p50": 57.39
     }
   }
 }
