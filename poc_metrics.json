@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-12T11:56:07Z",
+  "generated_at": "2026-12-12T11:56:56Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.14
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-12T11:56:07Z",
+    "updated_at": "2026-12-12T11:56:56Z",
     "total_prs_raised": 84,
     "merged_count": 52,
     "open_ready_count": 23,
@@ -1065,7 +1065,7 @@
         "review_count": 1,
         "perf_summary": "\u2014",
         "coverage_summary": "1683 tests, 0 skipped; cov line 86.98% -> 86.98% (+0.00), branch 72.95% -> 72.99% (+0.05); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 36.2,
+        "age_days": 36.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1184,7 +1184,7 @@
         "age_days": 35.1,
         "assignee": "shrutisinghania",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W45",
         "iso_week": "2026-W45"
@@ -1326,7 +1326,7 @@
         "review_count": 2,
         "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -64.7% lat, -0.1% alloc)",
         "coverage_summary": "1709 tests, 0 skipped; cov line 87.03% -> 87.04% (+0.01), branch 73.50% -> 73.57% (+0.07); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 33.2,
+        "age_days": 33.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2468,7 +2468,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-12T11:54:50Z",
+    "checked_at": "2026-12-12T11:56:48Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -3639,7 +3639,7 @@
       "review_count": 1,
       "perf_summary": "\u2014",
       "coverage_summary": "1683 tests, 0 skipped; cov line 86.98% -> 86.98% (+0.00), branch 72.95% -> 72.99% (+0.05); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 36.2,
+      "age_days": 36.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -3758,7 +3758,7 @@
       "age_days": 35.1,
       "assignee": "shrutisinghania",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W45",
       "iso_week": "2026-W45"
@@ -3900,7 +3900,7 @@
       "review_count": 2,
       "perf_summary": "36/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -64.7% lat, -0.1% alloc)",
       "coverage_summary": "1709 tests, 0 skipped; cov line 87.03% -> 87.04% (+0.01), branch 73.50% -> 73.57% (+0.07); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 33.2,
+      "age_days": 33.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
