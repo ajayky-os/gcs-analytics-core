@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:26:27Z",
+  "updated_at": "2026-12-12T13:27:16Z",
   "total_prs_raised": 84,
   "merged_count": 52,
   "open_ready_count": 23,
@@ -1368,7 +1368,7 @@
       "age_days": 32.4,
       "assignee": "shrutisinghania",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
