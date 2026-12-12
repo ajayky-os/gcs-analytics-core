@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:41:29Z",
+  "updated_at": "2026-12-12T14:42:18Z",
   "total_prs_raised": 84,
   "merged_count": 52,
   "open_ready_count": 23,
@@ -323,8 +323,8 @@
       "coverage_summary": "3398 tests, 0 skipped; cov line 90.82% / branch 82.80% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 45.2,
       "assignee": "ajayky-os",
-      "commits_behind": 2,
-      "is_stale": false,
+      "commits_behind": 0,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W44",
       "iso_week": "2026-W44"
@@ -411,7 +411,7 @@
       "age_days": 44.4,
       "assignee": "ajayky-os",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W44",
       "iso_week": "2026-W44"
@@ -1481,7 +1481,7 @@
       "review_count": 1,
       "perf_summary": "\u2014",
       "coverage_summary": "1813 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.43% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 31.3,
+      "age_days": 31.4,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
       "is_stale": false,
