@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-12T14:26:21Z",
+  "generated_at": "2026-12-12T14:27:25Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.14
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-12T14:26:21Z",
+    "updated_at": "2026-12-12T14:27:25Z",
     "total_prs_raised": 84,
     "merged_count": 52,
     "open_ready_count": 23,
@@ -1503,7 +1503,7 @@
         "age_days": 31.3,
         "assignee": "prudhvimaharishi",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -1587,7 +1587,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "3284 tests, 0 skipped",
-        "age_days": 30.3,
+        "age_days": 30.4,
         "assignee": "prudhvimaharishi",
         "commits_behind": 1,
         "is_stale": false,
@@ -2312,7 +2312,7 @@
         "review_count": 2,
         "perf_summary": "5/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=256}` -7.6% lat, -0.0% alloc)",
         "coverage_summary": "3289 tests, 0 skipped",
-        "age_days": 9.3,
+        "age_days": 9.4,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2468,7 +2468,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-12T14:24:51Z",
+    "checked_at": "2026-12-12T14:27:16Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
     "actionable_count": 0
@@ -4077,7 +4077,7 @@
       "age_days": 31.3,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -4161,7 +4161,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "3284 tests, 0 skipped",
-      "age_days": 30.3,
+      "age_days": 30.4,
       "assignee": "prudhvimaharishi",
       "commits_behind": 1,
       "is_stale": false,
@@ -4886,7 +4886,7 @@
       "review_count": 2,
       "perf_summary": "5/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=1024,ranges=256}` -7.6% lat, -0.0% alloc)",
       "coverage_summary": "3289 tests, 0 skipped",
-      "age_days": 9.3,
+      "age_days": 9.4,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
