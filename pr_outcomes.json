@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:26:12Z",
+  "updated_at": "2026-12-12T15:27:15Z",
   "total_prs_raised": 84,
   "merged_count": 52,
   "open_ready_count": 23,
@@ -1542,7 +1542,7 @@
       "age_days": 30.5,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -1570,7 +1570,7 @@
       "coverage_summary": "3284 tests, 0 skipped",
       "age_days": 30.4,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 1,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W46",
