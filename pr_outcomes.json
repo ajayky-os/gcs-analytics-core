@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:24:58Z",
+  "updated_at": "2026-12-12T07:27:01Z",
   "total_prs_raised": 84,
   "merged_count": 52,
   "open_ready_count": 23,
@@ -2351,7 +2351,7 @@
       "review_count": 3,
       "perf_summary": "7/45 IMPROVED (top: `VectoredRangeCoalescingBenchmark.mergeRanges{gapBytes=0,ranges=16}` -6.7% lat, -0.0% alloc)",
       "coverage_summary": "3387 tests, 0 skipped",
-      "age_days": 8.0,
+      "age_days": 8.1,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
