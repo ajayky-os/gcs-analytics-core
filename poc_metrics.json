@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:26:53Z",
+  "generated_at": "2026-12-14T13:39:55Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 104.15,
-    "total_gate_cpu_hours": 8.14
+    "total_gate_cpu_hours": 8.26
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-14T13:26:53Z",
+    "updated_at": "2026-12-14T13:39:55Z",
     "total_prs_raised": 84,
     "merged_count": 52,
     "open_ready_count": 23,
@@ -746,7 +746,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1539 tests, 0 skipped",
-        "age_days": 43.1,
+        "age_days": 43.2,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -891,7 +891,7 @@
         "review_count": 9,
         "perf_summary": "\u2014",
         "coverage_summary": "1658 tests, 0 skipped",
-        "age_days": 40.3,
+        "age_days": 40.4,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2137,7 +2137,7 @@
         "comment_count": 3,
         "review_count": 1,
         "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
-        "coverage_summary": "3287 tests, 0 skipped",
+        "coverage_summary": "3431 tests, 0 skipped; cov line 90.86% / branch 82.63% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 13.3,
         "assignee": "dheerajsngh",
         "commits_behind": 12,
@@ -2468,10 +2468,10 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-14T13:26:45Z",
+    "checked_at": "2026-12-14T13:39:45Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 23,
-    "actionable_count": 1
+    "actionable_count": 0
   },
   "bugs_summary": {
     "component_id": null,
@@ -3329,7 +3329,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 43.1,
+      "age_days": 43.2,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -3474,7 +3474,7 @@
       "review_count": 9,
       "perf_summary": "\u2014",
       "coverage_summary": "1658 tests, 0 skipped",
-      "age_days": 40.3,
+      "age_days": 40.4,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4720,7 +4720,7 @@
       "comment_count": 3,
       "review_count": 1,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
-      "coverage_summary": "3287 tests, 0 skipped",
+      "coverage_summary": "3431 tests, 0 skipped; cov line 90.86% / branch 82.63% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 13.3,
       "assignee": "dheerajsngh",
       "commits_behind": 12,
