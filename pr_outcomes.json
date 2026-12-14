@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:24:54Z",
+  "updated_at": "2026-12-14T13:26:53Z",
   "total_prs_raised": 84,
   "merged_count": 52,
   "open_ready_count": 23,
@@ -2123,7 +2123,7 @@
       "assignee": "dheerajsngh",
       "commits_behind": 12,
       "is_stale": true,
-      "has_conflict": false,
+      "has_conflict": true,
       "week": "W49",
       "iso_week": "2026-W49"
     },
