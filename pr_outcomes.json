@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:12:28Z",
+  "updated_at": "2026-12-15T06:25:00Z",
   "total_prs_raised": 85,
   "merged_count": 52,
   "open_ready_count": 24,
@@ -872,7 +872,7 @@
       "review_count": 9,
       "perf_summary": "\u2014",
       "coverage_summary": "1658 tests, 0 skipped",
-      "age_days": 41.0,
+      "age_days": 41.1,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -1542,7 +1542,7 @@
       "age_days": 33.1,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -1599,7 +1599,7 @@
       "coverage_summary": "3289 tests, 0 skipped; cov line 90.88% -> 90.88% (+0.01), branch 82.82% -> 82.79% (-0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 32.8,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 2,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W46",
@@ -1629,7 +1629,7 @@
       "age_days": 32.1,
       "assignee": "prudhvimaharishi",
       "commits_behind": 2,
-      "is_stale": false,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
