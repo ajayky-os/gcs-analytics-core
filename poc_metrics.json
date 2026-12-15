@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-15T23:42:12Z",
+  "generated_at": "2026-12-15T23:54:58Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.44
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-15T23:42:12Z",
+    "updated_at": "2026-12-15T23:54:58Z",
     "total_prs_raised": 86,
     "merged_count": 53,
     "open_ready_count": 24,
@@ -1761,7 +1761,7 @@
         "review_count": 3,
         "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
         "coverage_summary": "3293 tests, 0 skipped",
-        "age_days": 27.5,
+        "age_days": 27.6,
         "assignee": "animesh-g",
         "commits_behind": 16,
         "is_stale": true,
@@ -1877,7 +1877,7 @@
         "review_count": 2,
         "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
         "coverage_summary": "3285 tests, 0 skipped",
-        "age_days": 25.5,
+        "age_days": 25.6,
         "assignee": "animesh-g",
         "commits_behind": 16,
         "is_stale": true,
@@ -2526,7 +2526,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-15T23:42:04Z",
+    "checked_at": "2026-12-15T23:54:47Z",
     "onduty_user": "prudhvimaharishi",
     "total_open_prs": 24,
     "actionable_count": 0
@@ -4402,7 +4402,7 @@
       "review_count": 3,
       "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
       "coverage_summary": "3293 tests, 0 skipped",
-      "age_days": 27.5,
+      "age_days": 27.6,
       "assignee": "animesh-g",
       "commits_behind": 16,
       "is_stale": true,
@@ -4518,7 +4518,7 @@
       "review_count": 2,
       "perf_summary": "7/45 IMPROVED (top: `TelemetryOverheadBenchmark.measureOperation{listenerCount=0}` -20.7% lat, -20.7% alloc)",
       "coverage_summary": "3285 tests, 0 skipped",
-      "age_days": 25.5,
+      "age_days": 25.6,
       "assignee": "animesh-g",
       "commits_behind": 16,
       "is_stale": true,
