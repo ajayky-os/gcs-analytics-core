@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-15T06:39:56Z",
+  "generated_at": "2026-12-15T06:42:12Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 125,
+    "total_iterations_logged": 126,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 26,
-    "substantive_iterations": 123,
-    "unique_upstream_prs": 85,
+    "substantive_iterations": 124,
+    "unique_upstream_prs": 86,
     "merged_upstream_prs": 52,
-    "open_vetted_draft_prs": 24,
+    "open_vetted_draft_prs": 25,
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 104.28,
-    "total_gate_cpu_hours": 8.29
+    "total_agent_wall_hours": 105.18,
+    "total_gate_cpu_hours": 8.43
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-15T06:39:56Z",
-    "total_prs_raised": 85,
+    "updated_at": "2026-12-15T06:42:12Z",
+    "total_prs_raised": 86,
     "merged_count": 52,
-    "open_ready_count": 24,
+    "open_ready_count": 25,
     "open_draft_count": 0,
     "closed_unmerged_count": 9,
     "acceptance_rate_closed_prs": 0.852,
-    "overall_merge_rate_to_date": 0.612,
+    "overall_merge_rate_to_date": 0.605,
     "median_hours_to_merge": 36.21,
     "p90_hours_to_merge": 176.87,
     "prs": [
@@ -2493,11 +2493,40 @@
         "has_conflict": false,
         "week": "W51",
         "iso_week": "2026-W51"
+      },
+      {
+        "pr_number": 561,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/561",
+        "title": "fix(client): guard SequentialReadStrategy reopen state on failure",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 362,
+        "additions": 350,
+        "deletions": 12,
+        "iter": "20261215-054740-sequential-read-strategy-reopen-state",
+        "created_at": "2026-12-15T06:41:25Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -18.9% lat, +5.5% alloc)",
+        "coverage_summary": "3470 tests, 0 skipped; cov line 90.87% -> 90.87% (+0.01), branch 82.65% -> 82.66% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W51",
+        "iso_week": "2026-W51"
       }
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-15T06:39:47Z",
+    "checked_at": "2026-12-15T06:42:03Z",
     "onduty_user": "shrutisinghania",
     "total_open_prs": 24,
     "actionable_count": 0
@@ -2596,9 +2625,9 @@
     {
       "iso_week": "2026-W51",
       "wk": "W51",
-      "raised": 1,
+      "raised": 2,
       "merged": 0,
-      "open": 1,
+      "open": 2,
       "closed": 0,
       "halts": 3
     }
@@ -5105,6 +5134,35 @@
       "has_conflict": false,
       "week": "W51",
       "iso_week": "2026-W51"
+    },
+    {
+      "pr_number": 561,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/561",
+      "title": "fix(client): guard SequentialReadStrategy reopen state on failure",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 362,
+      "additions": 350,
+      "deletions": 12,
+      "iter": "20261215-054740-sequential-read-strategy-reopen-state",
+      "created_at": "2026-12-15T06:41:25Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "10/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -18.9% lat, +5.5% alloc)",
+      "coverage_summary": "3470 tests, 0 skipped; cov line 90.87% -> 90.87% (+0.01), branch 82.65% -> 82.66% (+0.01); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W51",
+      "iso_week": "2026-W51"
     }
   ],
   "perf_and_bug_ledger": {
@@ -6185,19 +6243,19 @@
       "net_saved_swe_days_p50": 43.58
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 24,
-      "raw_counterfactual_hours_p25": 106.68,
-      "raw_counterfactual_hours_p50": 157.36,
+      "open_draft_pr_count": 25,
+      "raw_counterfactual_hours_p25": 110.68,
+      "raw_counterfactual_hours_p50": 163.36,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.612,
-      "risk_adjusted_hours_p25": 83.92,
-      "risk_adjusted_hours_p50": 124.15
+      "empirical_promoted_merge_rate": 0.605,
+      "risk_adjusted_hours_p25": 86.72,
+      "risk_adjusted_hours_p50": 128.35
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 320.1,
-      "net_saved_hours_p50": 472.76,
-      "net_saved_swe_days_p25": 40.01,
-      "net_saved_swe_days_p50": 59.09
+      "net_saved_hours_p25": 322.9,
+      "net_saved_hours_p50": 476.96,
+      "net_saved_swe_days_p25": 40.36,
+      "net_saved_swe_days_p50": 59.62
     }
   }
 }
