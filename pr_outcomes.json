@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:25:00Z",
+  "updated_at": "2026-12-15T06:27:39Z",
   "total_prs_raised": 85,
   "merged_count": 52,
   "open_ready_count": 24,
@@ -727,7 +727,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 43.8,
+      "age_days": 43.9,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -1600,7 +1600,7 @@
       "age_days": 32.8,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -1628,7 +1628,7 @@
       "coverage_summary": "1885 tests, 0 skipped; cov line 87.10% -> 87.11% (+0.01), branch 74.23% -> 74.28% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 32.1,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 2,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W46",
