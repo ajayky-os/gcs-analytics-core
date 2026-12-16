@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:10:59Z",
+  "updated_at": "2026-12-16T08:13:13Z",
   "total_prs_raised": 88,
   "merged_count": 53,
   "open_ready_count": 26,
@@ -1974,7 +1974,7 @@
       "review_count": 4,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -7.8% lat, -2.2% alloc)",
       "coverage_summary": "2820 tests, 0 skipped",
-      "age_days": 19.1,
+      "age_days": 19.2,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
