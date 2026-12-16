@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-16T06:12:55Z",
+  "generated_at": "2026-12-16T06:22:21Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 128,
+    "total_iterations_logged": 129,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 27,
-    "substantive_iterations": 126,
-    "unique_upstream_prs": 87,
+    "substantive_iterations": 127,
+    "unique_upstream_prs": 88,
     "merged_upstream_prs": 53,
-    "open_vetted_draft_prs": 25,
+    "open_vetted_draft_prs": 26,
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 106.87,
-    "total_gate_cpu_hours": 8.59
+    "total_agent_wall_hours": 107.3,
+    "total_gate_cpu_hours": 8.82
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-16T06:12:55Z",
-    "total_prs_raised": 87,
+    "updated_at": "2026-12-16T06:22:21Z",
+    "total_prs_raised": 88,
     "merged_count": 53,
-    "open_ready_count": 25,
+    "open_ready_count": 26,
     "open_draft_count": 0,
     "closed_unmerged_count": 9,
     "acceptance_rate_closed_prs": 0.855,
-    "overall_merge_rate_to_date": 0.609,
+    "overall_merge_rate_to_date": 0.602,
     "median_hours_to_merge": 32.47,
     "p90_hours_to_merge": 176.87,
     "prs": [
@@ -891,7 +891,7 @@
         "review_count": 9,
         "perf_summary": "\u2014",
         "coverage_summary": "1658 tests, 0 skipped",
-        "age_days": 42.0,
+        "age_days": 42.1,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2551,6 +2551,35 @@
         "has_conflict": false,
         "week": "W51",
         "iso_week": "2026-W51"
+      },
+      {
+        "pr_number": 566,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/566",
+        "title": "fix(common): reject null options and prefix in OpenTelemetryOptions",
+        "state": "OPEN_READY",
+        "change_type": "fix",
+        "task_class": "correctness_fix",
+        "loc": 47,
+        "additions": 47,
+        "deletions": 0,
+        "iter": "20261216-055548-otel-options-null-validation",
+        "created_at": "2026-12-16T06:20:32Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 1,
+        "perf_summary": "12/45 IMPROVED (top: `FooterPrefetchBenchmark.readFooterUnknownSize{prefetchEnabled=false}` -12.4% lat, -0.6% alloc)",
+        "coverage_summary": "3722 tests, 0 skipped; cov line 93.49% -> 93.49% (+0.00), branch 84.09% -> 84.09% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W51",
+        "iso_week": "2026-W51"
       }
     ]
   },
@@ -2654,9 +2683,9 @@
     {
       "iso_week": "2026-W51",
       "wk": "W51",
-      "raised": 3,
+      "raised": 4,
       "merged": 1,
-      "open": 2,
+      "open": 3,
       "closed": 0,
       "halts": 4
     }
@@ -3561,7 +3590,7 @@
       "review_count": 9,
       "perf_summary": "\u2014",
       "coverage_summary": "1658 tests, 0 skipped",
-      "age_days": 42.0,
+      "age_days": 42.1,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -5221,6 +5250,35 @@
       "has_conflict": false,
       "week": "W51",
       "iso_week": "2026-W51"
+    },
+    {
+      "pr_number": 566,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/566",
+      "title": "fix(common): reject null options and prefix in OpenTelemetryOptions",
+      "state": "OPEN_READY",
+      "change_type": "fix",
+      "task_class": "correctness_fix",
+      "loc": 47,
+      "additions": 47,
+      "deletions": 0,
+      "iter": "20261216-055548-otel-options-null-validation",
+      "created_at": "2026-12-16T06:20:32Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 1,
+      "perf_summary": "12/45 IMPROVED (top: `FooterPrefetchBenchmark.readFooterUnknownSize{prefetchEnabled=false}` -12.4% lat, -0.6% alloc)",
+      "coverage_summary": "3722 tests, 0 skipped; cov line 93.49% -> 93.49% (+0.00), branch 84.09% -> 84.09% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W51",
+      "iso_week": "2026-W51"
     }
   ],
   "perf_and_bug_ledger": {
@@ -6317,19 +6375,19 @@
       "net_saved_swe_days_p50": 44.41
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 25,
-      "raw_counterfactual_hours_p25": 110.68,
-      "raw_counterfactual_hours_p50": 163.36,
+      "open_draft_pr_count": 26,
+      "raw_counterfactual_hours_p25": 114.68,
+      "raw_counterfactual_hours_p50": 169.36,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.609,
-      "risk_adjusted_hours_p25": 86.72,
-      "risk_adjusted_hours_p50": 128.35
+      "empirical_promoted_merge_rate": 0.602,
+      "risk_adjusted_hours_p25": 89.52,
+      "risk_adjusted_hours_p50": 132.55
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 327.57,
-      "net_saved_hours_p50": 483.63,
-      "net_saved_swe_days_p25": 40.95,
-      "net_saved_swe_days_p50": 60.45
+      "net_saved_hours_p25": 330.37,
+      "net_saved_hours_p50": 487.83,
+      "net_saved_swe_days_p25": 41.3,
+      "net_saved_swe_days_p50": 60.98
     }
   }
 }
