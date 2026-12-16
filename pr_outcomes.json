@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:11:54Z",
+  "updated_at": "2026-12-16T06:12:55Z",
   "total_prs_raised": 87,
   "merged_count": 53,
   "open_ready_count": 25,
@@ -1571,7 +1571,7 @@
       "age_days": 34.0,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
