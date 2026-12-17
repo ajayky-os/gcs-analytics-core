@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:58:54Z",
+  "updated_at": "2026-12-17T07:05:05Z",
   "total_prs_raised": 90,
   "merged_count": 54,
   "open_ready_count": 27,
@@ -1742,7 +1742,7 @@
       "review_count": 3,
       "perf_summary": "15/45 IMPROVED (top: `HermeticInputStreamBenchmark.readVectored{objectSize=1048576}` -24.3% lat, -0.0% alloc)",
       "coverage_summary": "3293 tests, 0 skipped",
-      "age_days": 28.8,
+      "age_days": 28.9,
       "assignee": "animesh-g",
       "commits_behind": 21,
       "is_stale": true,
