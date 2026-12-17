@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-17T06:20:53Z",
+  "generated_at": "2026-12-17T06:26:54Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 9.1
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-17T06:20:53Z",
+    "updated_at": "2026-12-17T06:26:54Z",
     "total_prs_raised": 90,
     "merged_count": 54,
     "open_ready_count": 27,
@@ -746,7 +746,7 @@
         "review_count": 2,
         "perf_summary": "\u2014",
         "coverage_summary": "1539 tests, 0 skipped",
-        "age_days": 45.8,
+        "age_days": 45.9,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1503,7 +1503,7 @@
         "age_days": 36.0,
         "assignee": "prudhvimaharishi",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -1589,8 +1589,8 @@
         "coverage_summary": "3284 tests, 0 skipped",
         "age_days": 35.0,
         "assignee": "prudhvimaharishi",
-        "commits_behind": 5,
-        "is_stale": false,
+        "commits_behind": 0,
+        "is_stale": true,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -2642,7 +2642,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-17T06:20:45Z",
+    "checked_at": "2026-12-17T06:26:45Z",
     "onduty_user": "prudhvimaharishi",
     "total_open_prs": 25,
     "actionable_count": 4
@@ -3503,7 +3503,7 @@
       "review_count": 2,
       "perf_summary": "\u2014",
       "coverage_summary": "1539 tests, 0 skipped",
-      "age_days": 45.8,
+      "age_days": 45.9,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4260,7 +4260,7 @@
       "age_days": 36.0,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -4346,8 +4346,8 @@
       "coverage_summary": "3284 tests, 0 skipped",
       "age_days": 35.0,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 5,
-      "is_stale": false,
+      "commits_behind": 0,
+      "is_stale": true,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
