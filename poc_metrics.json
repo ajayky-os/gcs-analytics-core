@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-18T09:57:06Z",
+  "generated_at": "2026-12-18T09:59:16Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 133,
+    "total_iterations_logged": 134,
     "smoke_iterations_excluded": 2,
     "error_or_quota_halted_iterations": 28,
-    "substantive_iterations": 131,
-    "unique_upstream_prs": 90,
+    "substantive_iterations": 132,
+    "unique_upstream_prs": 91,
     "merged_upstream_prs": 55,
-    "open_vetted_draft_prs": 26,
+    "open_vetted_draft_prs": 27,
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
-    "total_agent_wall_hours": 108.89,
-    "total_gate_cpu_hours": 8.57
+    "total_agent_wall_hours": 109.02,
+    "total_gate_cpu_hours": 8.59
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-18T09:57:06Z",
-    "total_prs_raised": 90,
+    "updated_at": "2026-12-18T09:59:16Z",
+    "total_prs_raised": 91,
     "merged_count": 55,
-    "open_ready_count": 26,
+    "open_ready_count": 27,
     "open_draft_count": 0,
     "closed_unmerged_count": 9,
     "acceptance_rate_closed_prs": 0.859,
-    "overall_merge_rate_to_date": 0.611,
+    "overall_merge_rate_to_date": 0.604,
     "median_hours_to_merge": 33.55,
     "p90_hours_to_merge": 176.87,
     "prs": [
@@ -1297,7 +1297,7 @@
         "review_count": 3,
         "perf_summary": "38/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -64.7% lat, -0.1% alloc)",
         "coverage_summary": "1709 tests, 0 skipped; cov line 87.03% -> 87.03% (+0.00), branch 73.50% -> 73.55% (+0.05); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 39.2,
+        "age_days": 39.3,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2638,6 +2638,35 @@
         "has_conflict": false,
         "week": "W51",
         "iso_week": "2026-W51"
+      },
+      {
+        "pr_number": 570,
+        "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/570",
+        "title": "test(client): cover cleanup and self-suppression in GcsFileSystemImpl",
+        "state": "OPEN_READY",
+        "change_type": "test",
+        "task_class": "benchmark_or_test_infra",
+        "loc": 80,
+        "additions": 80,
+        "deletions": 0,
+        "iter": "20261218-095059-gcs-filesystem-cleanup-self-suppression-tests",
+        "created_at": "2026-12-18T09:58:44Z",
+        "merged_at": null,
+        "closed_at": null,
+        "hours_to_merge": null,
+        "review_decision": "PENDING",
+        "commit_count": 1,
+        "comment_count": 1,
+        "review_count": 0,
+        "perf_summary": "\u2014",
+        "coverage_summary": "3801 tests, 0 skipped; cov line 93.56% -> 93.58% (+0.02), branch 84.22% -> 84.25% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "age_days": 0.0,
+        "assignee": "\u2014",
+        "commits_behind": 0,
+        "is_stale": false,
+        "has_conflict": false,
+        "week": "W51",
+        "iso_week": "2026-W51"
       }
     ]
   },
@@ -2741,9 +2770,9 @@
     {
       "iso_week": "2026-W51",
       "wk": "W51",
-      "raised": 6,
+      "raised": 7,
       "merged": 2,
-      "open": 4,
+      "open": 5,
       "closed": 0,
       "halts": 5
     }
@@ -2752,8 +2781,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 22,
-    "nit": 43,
-    "total": 115
+    "nit": 44,
+    "total": 116
   },
   "critic_distribution": [
     {
@@ -2782,7 +2811,7 @@
       "blocker": 9,
       "major": 4,
       "minor": 3,
-      "nit": 11
+      "nit": 12
     }
   ],
   "deliverables": [
@@ -4054,7 +4083,7 @@
       "review_count": 3,
       "perf_summary": "38/45 IMPROVED (top: `HermeticInputStreamBenchmark.sequentialRead{objectSize=16777216}` -64.7% lat, -0.1% alloc)",
       "coverage_summary": "1709 tests, 0 skipped; cov line 87.03% -> 87.03% (+0.00), branch 73.50% -> 73.55% (+0.05); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 39.2,
+      "age_days": 39.3,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -5395,6 +5424,35 @@
       "has_conflict": false,
       "week": "W51",
       "iso_week": "2026-W51"
+    },
+    {
+      "pr_number": 570,
+      "url": "https://github.com/GoogleCloudPlatform/gcs-analytics-core/pull/570",
+      "title": "test(client): cover cleanup and self-suppression in GcsFileSystemImpl",
+      "state": "OPEN_READY",
+      "change_type": "test",
+      "task_class": "benchmark_or_test_infra",
+      "loc": 80,
+      "additions": 80,
+      "deletions": 0,
+      "iter": "20261218-095059-gcs-filesystem-cleanup-self-suppression-tests",
+      "created_at": "2026-12-18T09:58:44Z",
+      "merged_at": null,
+      "closed_at": null,
+      "hours_to_merge": null,
+      "review_decision": "PENDING",
+      "commit_count": 1,
+      "comment_count": 1,
+      "review_count": 0,
+      "perf_summary": "\u2014",
+      "coverage_summary": "3801 tests, 0 skipped; cov line 93.56% -> 93.58% (+0.02), branch 84.22% -> 84.25% (+0.03); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "age_days": 0.0,
+      "assignee": "\u2014",
+      "commits_behind": 0,
+      "is_stale": false,
+      "has_conflict": false,
+      "week": "W51",
+      "iso_week": "2026-W51"
     }
   ],
   "perf_and_bug_ledger": {
@@ -5605,6 +5663,14 @@
         "category": "benchmark_validity",
         "finding": "Empty OperationListener callbacks allowed C2 JIT scalar replacement of MetricKey and singletonMap; consuming into a volatile sink corrected recordMetric from 3.0 ns/op to 11.7 ns/op.",
         "source": "pilot_backfill"
+      },
+      {
+        "iter": "20261218-095059-gcs-filesystem-cleanup-self-suppression-tests",
+        "pr": "#570",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/GcsFileSystemImplTest.java:1875",
+        "finding": "Uses AssertionError in assertThrows(AssertionError.class, ...) to trigger Error propagation out of Telemetry.notifyStart; PLAYBOOK.md recommends LinkageError or OutOfMemoryError to avoid aliasing JUnit's AssertionFailedError. Safe here because no assertions run inside the lambda and isSameInstanceAs(startFailure) verifies exact identity, and it matches the neighboring test at line 1837.",
+        "source": "critic_json"
       },
       {
         "iter": "20261110-034955-output-stream-idempotent-close-and-guard",
@@ -6491,19 +6557,19 @@
       "net_saved_swe_days_p50": 45.99
     },
     "pending_vetted_pipeline": {
-      "open_draft_pr_count": 26,
-      "raw_counterfactual_hours_p25": 115.35,
-      "raw_counterfactual_hours_p50": 170.03,
+      "open_draft_pr_count": 27,
+      "raw_counterfactual_hours_p25": 120.02,
+      "raw_counterfactual_hours_p50": 176.7,
       "prior_weight_w_draft": 0.7,
-      "empirical_promoted_merge_rate": 0.611,
-      "risk_adjusted_hours_p25": 89.98,
-      "risk_adjusted_hours_p50": 133.02
+      "empirical_promoted_merge_rate": 0.604,
+      "risk_adjusted_hours_p25": 93.25,
+      "risk_adjusted_hours_p50": 137.69
     },
     "combined_realized_plus_pipeline": {
-      "net_saved_hours_p25": 339.5,
-      "net_saved_hours_p50": 500.97,
-      "net_saved_swe_days_p25": 42.44,
-      "net_saved_swe_days_p50": 62.62
+      "net_saved_hours_p25": 342.77,
+      "net_saved_hours_p50": 505.64,
+      "net_saved_swe_days_p25": 42.85,
+      "net_saved_swe_days_p50": 63.2
     }
   }
 }
