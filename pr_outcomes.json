@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:54:59Z",
+  "updated_at": "2026-12-22T12:57:07Z",
   "total_prs_raised": 91,
   "merged_count": 55,
   "open_ready_count": 27,
@@ -292,7 +292,7 @@
       "review_count": 3,
       "perf_summary": "\u2014",
       "coverage_summary": "1544 tests, 0 skipped",
-      "age_days": 55.1,
+      "age_days": 55.2,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
