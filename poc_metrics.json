@@ -1,14 +1,14 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-23T03:42:11Z",
+  "generated_at": "2026-12-23T03:47:50Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
   "funnel": {
-    "total_iterations_logged": 146,
+    "total_iterations_logged": 147,
     "smoke_iterations_excluded": 2,
-    "error_or_quota_halted_iterations": 40,
-    "substantive_iterations": 144,
+    "error_or_quota_halted_iterations": 41,
+    "substantive_iterations": 145,
     "unique_upstream_prs": 91,
     "merged_upstream_prs": 55,
     "open_vetted_draft_prs": 27,
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.59
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-23T03:42:11Z",
+    "updated_at": "2026-12-23T03:47:50Z",
     "total_prs_raised": 91,
     "merged_count": 55,
     "open_ready_count": 27,
@@ -2783,7 +2783,7 @@
       "merged": 0,
       "open": 0,
       "closed": 0,
-      "halts": 6
+      "halts": 7
     }
   ],
   "critic_by_severity": {
