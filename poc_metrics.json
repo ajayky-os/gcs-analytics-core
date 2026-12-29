@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-29T00:09:09Z",
+  "generated_at": "2026-12-29T00:11:24Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -18,7 +18,7 @@
     "total_gate_cpu_hours": 8.59
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-29T00:09:09Z",
+    "updated_at": "2026-12-29T00:11:24Z",
     "total_prs_raised": 91,
     "merged_count": 55,
     "open_ready_count": 27,
@@ -1007,7 +1007,7 @@
         "review_count": 5,
         "perf_summary": "4/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -19.3% lat, -4.8% alloc)",
         "coverage_summary": "1698 tests, 0 skipped; cov line 87.03% / branch 73.50% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 53.7,
+        "age_days": 53.8,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -1355,7 +1355,7 @@
         "review_count": 4,
         "perf_summary": "5/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -7.4% lat, -100.0% alloc)",
         "coverage_summary": "1885 tests, 0 skipped; cov line 87.11% / branch 74.32% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 49.5,
+        "age_days": 49.6,
         "assignee": "\u2014",
         "commits_behind": 0,
         "is_stale": false,
@@ -2671,7 +2671,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-29T00:09:00Z",
+    "checked_at": "2026-12-29T00:11:15Z",
     "onduty_user": "animesh-g",
     "total_open_prs": 25,
     "actionable_count": 0
@@ -3811,7 +3811,7 @@
       "review_count": 5,
       "perf_summary": "4/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -19.3% lat, -4.8% alloc)",
       "coverage_summary": "1698 tests, 0 skipped; cov line 87.03% / branch 73.50% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 53.7,
+      "age_days": 53.8,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
@@ -4159,7 +4159,7 @@
       "review_count": 4,
       "perf_summary": "5/45 IMPROVED (top: `TelemetryOverheadBenchmark.caffeineCacheHit` -7.4% lat, -100.0% alloc)",
       "coverage_summary": "1885 tests, 0 skipped; cov line 87.11% / branch 74.32% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 49.5,
+      "age_days": 49.6,
       "assignee": "\u2014",
       "commits_behind": 0,
       "is_stale": false,
