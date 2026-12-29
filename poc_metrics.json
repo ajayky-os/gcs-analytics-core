@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-29T10:24:19Z",
+  "generated_at": "2026-12-29T10:26:39Z",
   "project": "gcs-analytics-core",
   "output_mode": "pr",
   "upstream_repo": "GoogleCloudPlatform/gcs-analytics-core",
@@ -15,10 +15,10 @@
     "closed_unmerged_prs": 9,
     "critic_major_catches": 50,
     "total_agent_wall_hours": 109.07,
-    "total_gate_cpu_hours": 8.59
+    "total_gate_cpu_hours": 8.58
   },
   "pr_outcomes": {
-    "updated_at": "2026-12-29T10:24:19Z",
+    "updated_at": "2026-12-29T10:26:39Z",
     "total_prs_raised": 91,
     "merged_count": 55,
     "open_ready_count": 27,
@@ -1471,10 +1471,10 @@
         "review_count": 1,
         "perf_summary": "8/45 IMPROVED (top: `SmallObjectCacheBenchmark.coldRead` -12.5% lat, +0.0% alloc)",
         "coverage_summary": "1816 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.39% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-        "age_days": 48.2,
+        "age_days": 48.3,
         "assignee": "prudhvimaharishi",
         "commits_behind": 0,
-        "is_stale": true,
+        "is_stale": false,
         "has_conflict": false,
         "week": "W46",
         "iso_week": "2026-W46"
@@ -1502,7 +1502,7 @@
         "coverage_summary": "1813 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.43% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 48.2,
         "assignee": "prudhvimaharishi",
-        "commits_behind": 1,
+        "commits_behind": 0,
         "is_stale": true,
         "has_conflict": false,
         "week": "W46",
@@ -2137,7 +2137,7 @@
         "comment_count": 3,
         "review_count": 1,
         "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
-        "coverage_summary": "3431 tests, 0 skipped; cov line 90.86% / branch 82.63% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+        "coverage_summary": "3991 tests, 0 skipped; cov line 93.56% / branch 84.24% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
         "age_days": 28.2,
         "assignee": "dheerajsngh",
         "commits_behind": 15,
@@ -2671,7 +2671,7 @@
     ]
   },
   "pr_maintenance_summary": {
-    "checked_at": "2026-12-29T10:24:10Z",
+    "checked_at": "2026-12-29T10:26:30Z",
     "onduty_user": "animesh-g",
     "total_open_prs": 25,
     "actionable_count": 0
@@ -2799,8 +2799,8 @@
     "blocker": 31,
     "major": 19,
     "minor": 22,
-    "nit": 44,
-    "total": 116
+    "nit": 45,
+    "total": 117
   },
   "critic_distribution": [
     {
@@ -2815,7 +2815,7 @@
       "blocker": 6,
       "major": 5,
       "minor": 8,
-      "nit": 11
+      "nit": 12
     },
     {
       "cat": "Perf / Alloc / Bench",
@@ -4275,10 +4275,10 @@
       "review_count": 1,
       "perf_summary": "8/45 IMPROVED (top: `SmallObjectCacheBenchmark.coldRead` -12.5% lat, +0.0% alloc)",
       "coverage_summary": "1816 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.39% (+0.00); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
-      "age_days": 48.2,
+      "age_days": 48.3,
       "assignee": "prudhvimaharishi",
       "commits_behind": 0,
-      "is_stale": true,
+      "is_stale": false,
       "has_conflict": false,
       "week": "W46",
       "iso_week": "2026-W46"
@@ -4306,7 +4306,7 @@
       "coverage_summary": "1813 tests, 0 skipped; cov line 86.76% -> 86.76% (+0.00), branch 73.39% -> 73.43% (+0.04); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 48.2,
       "assignee": "prudhvimaharishi",
-      "commits_behind": 1,
+      "commits_behind": 0,
       "is_stale": true,
       "has_conflict": false,
       "week": "W46",
@@ -4941,7 +4941,7 @@
       "comment_count": 3,
       "review_count": 1,
       "perf_summary": "6/45 IMPROVED (top: `GcsReadChannelOpenBenchmark.openAndReadOneByte_withFileInfo` -10.9% lat, -1.6% alloc)",
-      "coverage_summary": "3431 tests, 0 skipped; cov line 90.86% / branch 82.63% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
+      "coverage_summary": "3991 tests, 0 skipped; cov line 93.56% / branch 84.24% (no baseline; run `sil.py baseline`); integ missing env ['SIL_GCS_TEST_BUCKET'] (configure to enable this gate)",
       "age_days": 28.2,
       "assignee": "dheerajsngh",
       "commits_behind": 15,
@@ -6000,6 +6000,14 @@
         "severity": "nit",
         "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/GcsBidiReadChannelTest.java:1331",
         "finding": "range.getByteBufferFuture().get() has no timeout; if the `| Error` catch in readVectoredRanges() were ever regressed, this assertion would block until the JUnit/Surefire timeout rather than failing fast (matches existing tests in GcsBidiReadChannelTest, so non-blocking).",
+        "source": "critic_history"
+      },
+      {
+        "iter": "20261201-055004-bidi-read-channel-propagate-error-causes",
+        "pr": "#529",
+        "severity": "nit",
+        "category": "client/src/test/java/com/google/cloud/gcs/analyticscore/client/GcsBidiReadChannelTest.java:1621",
+        "finding": "range.getByteBufferFuture().get() is called without a timeout; if a future regression stopped completing pendingRanges on Error, this test would hang until the test runner timeout rather than failing fast.",
         "source": "critic_json"
       },
       {
